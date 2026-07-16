@@ -340,18 +340,25 @@ export default function DashboardShell() {
 
   // Trigger tab changes
   useEffect(() => {
-    if (activeTab === 'macro') {
-      fetchMacroData();
-      fetchHeatmapData(activeScorecard || '');
-    } else if (activeTab === 'redflag') {
+    if (activeTab === 'redflag') {
       fetchRedFlagData();
     } else if (activeTab === 'vendor') {
       fetchVendorData();
-      fetchSankeyData(activeScorecard || '');
     } else if (activeTab === 'search') {
       fetchSearchData();
     }
   }, [activeTab, redFlagFilter, searchPage]);
+
+  // Initial macro data fetch on mount (avoids re-fetch on drilldown)
+  useEffect(() => {
+    fetchMacroData();
+  }, []);
+
+  // Re-fetch heatmap and sankey when drilldown changes
+  useEffect(() => {
+    fetchHeatmapData(activeScorecard || '');
+    fetchSankeyData(activeScorecard || '');
+  }, [activeScorecard]);
 
   // Handle Civic Auditor Search Submit
   const handleSearchSubmit = (e) => {

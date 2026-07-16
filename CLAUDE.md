@@ -1,1 +1,2 @@
 @AGENTS.md
+@TRI-AGENT-PROTOCOL.md

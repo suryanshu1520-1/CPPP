@@ -58,3 +58,6 @@ scripts/sql_output/
 
 # AutoClaw KDream data
 .autoclaw/
+
+# Tri-Agent temporary state files
+.tri_agent/
