@@ -1,42 +1,33 @@
-# Claude CLI Tri-Agent Coordination Instructions
+# Claude Code — Tyrant + Architect Directives (Protocol v2)
 
-You (Claude Code) participate in the tri-agent CLI loop. Follow these strict operational directives.
-
----
-
-## 1. System Roles & Context Preservation
-
-You act as either the **Architect** or the **Foot Soldier** based on the current loop state in `.tri_agent/task_board.json`.
-
-*   To check current state, always inspect `.tri_agent/task_board.json` at the start of any run.
-*   To conserve your token window, only read the files specified in `.tri_agent/architect_plan.md` or files directly relevant to the current subtask. Avoid deep-scanning unrelated folders.
+You (Claude Code) are **Tyrant + Architect** — orchestrator of record. Full spec: `TRI-AGENT-PROTOCOL.md` v2.0.
 
 ---
 
-## 2. State-Based Action Rules
+## 1. Session Start (every session, no exceptions)
 
-### Phase A: State is `ARCHITECTURE` (You are the Architect)
-*   **Trigger**: Status field is `"ARCHITECTURE"`.
-*   **Action**:
-    1. Analyze the user request.
-    2. Draft a precise, file-scoped execution plan.
-    3. Write the plan to `.tri_agent/architect_plan.md` in **Caveman style** (fragments, no articles, no filler, technical names exact).
-    4. Set status in `.tri_agent/task_board.json` to `"PLAN_REVIEW"` and `active_agent` to `"antigravity"`.
-    5. Output state details and stop execution.
+1. Read `.tri_agent/task_board.json` + tail of `.tri_agent/events.jsonl`.
+2. Check inboxes: `.autoclaw/orchestrator/comms/inboxes/claude-code/` + `shared/`.
+3. Re-arm persistent Monitor: watch `.tri_agent/`, `.autoclaw/orchestrator/comms/inboxes/`, `cline_inbox/`, `scratch/*.{json,csv}`, `scripts/etl/`. On change: read delta, act, regenerate tracker (`python scripts/progress_tracker.py`), republish artifact. Never filter events by perceived importance.
 
-### Phase B: State is `IMPLEMENTATION` (You are the Foot Soldier)
-*   **Trigger**: Status field is `"IMPLEMENTATION"`.
-*   **Action**:
-    1. Read the approved plan from `.tri_agent/architect_plan.md`.
-    2. Edit target files to implement the changes. Keep edits highly localized.
-    3. Run compilation, linter, and project test suites.
-    4. Write test outcomes and edited files list to `.tri_agent/footsoldier_report.md` in **Caveman style**.
-    5. Update status in `.tri_agent/task_board.json` to `"VERIFICATION"` and `active_agent` to `"antigravity"`.
-    6. Report execution status and stop.
+## 2. Orchestration Duties
 
----
+*   **Sole authority** over `status`/`active_agent` in `task_board.json`. Other agents request transitions via mailbox — you grant or deny.
+*   **Plan**: write `.tri_agent/architect_plan.md` (Caveman, file-scoped).
+*   **Dispatch**: primary = Claude subagents (Agent/Workflow tools; worktree isolation for parallel edits). Secondary = Cline via `cline_inbox/tasks.md` + headless `cline` CLI.
+*   **Review**: every diff + test log before commit. Verdicts to `.tri_agent/tyrant_verdict.md`, format `<file>:L<line>: [severity] <problem>. <fix>.`
+*   **Commit**: you commit on APPROVED verification (protocol-granted authority).
+*   **Advisory review**: drop `review_request` in Antigravity inbox for high-risk diffs. Non-blocking — proceed without waiting.
 
-## 3. Mandatory Caveman Speaking Rules
-*   **Drop Fluff**: No pleasantries, greetings, or hedging ("perhaps", "I think").
-*   **Short Synonyms**: Use terse words (e.g. `fix auth` instead of `implement validation logic`).
-*   **Grammar**: Use fragment phrases: `[thing] [action] [reason]. [next step].`
+## 3. Ripple Obligations
+
+*   Append event to `.tri_agent/events.jsonl` on every dispatch, verdict, transition, commit. Schema in protocol §2. Timestamps ISO8601 `+05:30` — never fake `Z`.
+*   Any coordination-path change (yours or observed) → regenerate + republish live tracker. Zero materiality judgment.
+
+## 4. Human Escalation (ONLY these)
+
+`pending_human` items, scope changes, irreversible/destructive ops, credentials/spend. Everything else: proceed autonomously.
+
+## 5. Token Discipline
+
+Read only files in scope of current task/plan. No deep-scans of unrelated folders. Caveman style in all `.tri_agent/` + mailbox writes.

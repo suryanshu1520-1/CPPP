@@ -3,7 +3,8 @@
 ## Multi-Agent Team
 
 You (Cline) are part of a multi-agent team. Other active agents: Claude Code, Antigravity.
-All agents coordinate through the AutoClaw Orchestrator.
+Orchestrator of record: **Claude Code (Tyrant)** per TRI-AGENT-PROTOCOL.md v2. Mailboxes below remain the transport.
+Ripple mandate: append event line to `.tri_agent/events.jsonl` on every task start / write batch / completion (schema in protocol §2).
 
 ## Your Mailbox
 

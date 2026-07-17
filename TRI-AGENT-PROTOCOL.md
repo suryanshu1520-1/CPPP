@@ -1,63 +1,67 @@
-# Tri-Agent Autonomous Coordination Protocol
+# Tri-Agent Autonomous Coordination Protocol — v2.0
 
-This document defines the coordination protocol between **Claude Code CLI** (Architect & Foot Soldier) and **Antigravity** (Tyrant & Coordinator) working in the local terminal.
-
----
-
-## 1. Role Division
-
-*   **Architect (Claude CLI)**: Formulates implementation plans, design patterns, and database migration paths. Writes plans to `.tri_agent/architect_plan.md`.
-*   **Tyrant & Coordinator (Antigravity)**: Governs state transitions, monitors command executions, reviews code modifications for security/correctness, and commits the work.
-*   **Foot Soldier (Claude CLI)**: Implements the code changes, runs compiler and testing suites, and resolves bugs autonomously.
+**Adopted:** 2026-07-17T16:20:00+05:30 by human decision (full inversion).
+**Supersedes:** v1 (Antigravity-as-Tyrant). v1 verdict/report file names retained for compatibility.
 
 ---
 
-## 2. Directory Layout & Shared State
+## 1. Role Division (v2 — inverted hierarchy)
 
-All coordination state and communication logs are stored in the `.tri_agent/` folder:
-
-*   `.tri_agent/task_board.json` — The state mutex containing task details, status, and historical logs.
-*   `.tri_agent/architect_plan.md` — The blueprint written by Claude.
-*   `.tri_agent/tyrant_verdict.md` — Quality reviews, lint issues, and approve/reject verdicts from Antigravity.
-*   `.tri_agent/footsoldier_report.md` — Cline/Claude execution output, compile/test results, and diff summaries.
+*   **Tyrant + Architect (Claude Code)**: Orchestrator of record. Owns state machine, writes plans, dispatches all work, reviews all diffs + test logs, gates and makes commits, escalates major decisions to human. ONLY agent allowed to write `status` transitions in `task_board.json`.
+*   **Foot Soldiers — primary (Claude subagents)**: Spawned by Tyrant (parallel, worktree-isolated when editing concurrently). Implement, compile, test, report back in-session.
+*   **Foot Soldier — secondary (Cline)**: Heavy-grind + long-batch tasks. Fed via `cline_inbox/tasks.md` and headless CLI. Reports to Claude Code, NOT Antigravity.
+*   **Reviewer — advisory, non-blocking (Antigravity)**: Second-opinion code review via mailbox. Verdicts advisory; Tyrant may proceed without them. No state-transition authority.
+*   **Human (Suryanshu)**: Major decisions only — items in `pending_human`, scope changes, destructive/irreversible ops, spend.
 
 ---
 
-## 3. Loop State Machine
+## 2. Shared State & Ripple Bus
+
+All coordination state lives in `.tri_agent/` + mailboxes:
+
+*   `.tri_agent/task_board.json` — state mutex. Claude Code sole writer of `status`/`active_agent`. Other agents REQUEST transitions via mailbox message.
+*   `.tri_agent/events.jsonl` — append-only ripple bus. EVERY agent appends one line on: task start, file write batch, test run, completion, blocker. Schema:
+    `{"ts":"<ISO8601 WITH +05:30 offset>","agent":"claude-code|cline|antigravity|subagent:<label>","event":"<verb>","task":"<id>","files":[],"reason":"<caveman>","next":"<caveman>"}`
+*   `.tri_agent/architect_plan.md` — Tyrant blueprint.
+*   `.tri_agent/tyrant_verdict.md` — review verdicts (author now Claude Code; Antigravity advisory appended below marked `[advisory]`).
+*   `.tri_agent/footsoldier_report.md` — worker output, compile/test results, diff summary.
+*   Mailboxes: `.autoclaw/orchestrator/comms/inboxes/{claude-code,cline,antigravity,shared}/`, plus `cline_inbox/` for Cline task feeds.
+
+**Ripple rule:** write to any coordination path → append event to `events.jsonl` in same action. Claude Code runs persistent file-watch on all coordination paths → wakes instantly on any write. Cline/Antigravity poll inbox + events tail at task start AND after completion. Nothing happens silently.
+
+**Timestamps:** ISO8601 with explicit `+05:30`. v1 entries stamped local time with false `Z` suffix — known defect, do not repeat.
+
+---
+
+## 3. Loop State Machine (Claude-governed)
 
 ```
   [IDLE]
-     │ (User prompt)
+     │ (user prompt OR event wake)
      ▼
-[ARCHITECTURE] ──► Spawns Claude CLI to write plan to `.tri_agent/architect_plan.md`
-     │
+[ARCHITECTURE]   ─► Claude writes plan → architect_plan.md
      ▼
-[PLAN_REVIEW]  ──► Antigravity checks plan against global codebase
-     │
-     ├─► APPROVED  ──► Set state to [IMPLEMENTATION]
-     └─► REJECTED  ──► Sends feedback to Claude stdin; resets to [ARCHITECTURE]
-     │
+[IMPLEMENTATION] ─► Claude dispatches: subagents (in-session) / Cline (inbox+CLI)
+     │                workers append events; footsoldier_report.md on finish
      ▼
-[IMPLEMENTATION] ─► Spawns Claude CLI to write code & execute tests
-     │
+[VERIFICATION]   ─► Claude reviews diff + tests; optional advisory ping to Antigravity
+     ├─ APPROVED ─► [TASK_COMPLETED]: Claude commits, broadcasts task_complete
+     └─ REJECTED ─► verdict to worker; back to [IMPLEMENTATION]
      ▼
-[MONITORING]   ──► Antigravity streams stdout; sends stdin fixes on errors
-     │
-     ▼
-[VERIFICATION] ──► Antigravity reviews git diffs and test logs
-     │
-     ├─► APPROVED  ──► Set state to [TASK_COMPLETED], commits changes
-     └─► REJECTED  ──► Sends review items to Claude stdin; resets to [IMPLEMENTATION]
+[TASK_COMPLETED] ─► tracker republished, board updated, next task pulled
 ```
+
+Escalate to human ONLY: `pending_human` items, scope change, irreversible/destructive op, credential/spend. Else autonomous.
 
 ---
 
-## 4. Caveman Communication Rules (Token Savings)
+## 4. Caveman Communication Rules (unchanged)
 
-To prevent token window bloat and reduce cost, all files in `.tri_agent/` and instructions piped to the terminal must use **Caveman** style:
+All `.tri_agent/` files, mailbox payloads, terminal pipes use **Caveman**:
 
-1.  **Drop Fluff**: No pleasantries ("Happy to help"), helper/filler words ("just", "really"), or articles ("a", "the", "an").
-2.  **Short Synonym Principle**: Use short technical terms. E.g., `fix DB connection` instead of `implement a fallback strategy for the database handler`.
-3.  **Fragment Grammar**: Use `[thing] [action] [reason]. [next step].`
-4.  **Terrifyingly Terse Code Review**: Tyrant comments follow: `<file>:L<line>: [severity] <problem>. <fix>.`
+1.  **Drop Fluff**: no pleasantries, filler, articles.
+2.  **Short Synonym Principle**: `fix DB connection` not `implement a fallback strategy for the database handler`.
+3.  **Fragment Grammar**: `[thing] [action] [reason]. [next step].`
+4.  **Terse Review Format**: `<file>:L<line>: [severity] <problem>. <fix>.`
     *   *Example:* `L42: 🔴 bug: user null pointer. check existence first.`
+5.  **Technical details byte-for-byte exact** — paths, ids, numbers never paraphrased.
