@@ -22,9 +22,7 @@ Verify the integrity, record count, and schema consistency of the newly translat
 Recompile the global dashboard statistics and organization scorecards, and upload all files (including the 1.89 GB `dashboard_lite.db` database) to Cloudflare R2 storage.
 
 ### R2 Credentials:
-- **S3 Jurisdiction-Specific Endpoint**: `https://3d705866c73b85338f235ec768a71a07.r2.cloudflarestorage.com`
-- **Access Key ID**: `0f263cbf32e7d9815baf9b3be3311644`
-- **Secret Access Key**: `9cb5137c753b8663e02f0fe7bd0166807169d3b5d105cf42cee47e7e3b30784f`
+- **REDACTED 2026-07-17** — plaintext access key + secret were committed here (decd6c9, pushed to public GitHub 2026-07-13). Treat as compromised; rotate in Cloudflare dashboard. Scripts read `R2_ACCESS`/`R2_SECRET` from env — never put credentials in repo files.
 - **Bucket Name**: `tendertrace`
 
 ### Action Items:

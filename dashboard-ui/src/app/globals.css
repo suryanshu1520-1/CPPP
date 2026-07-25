@@ -38,6 +38,13 @@
   --risk-catastrophic: #D90429;
   /* Crimson — exclusive for high-confidence anomalies */
 
+  /* Aliases: components reference --color-risk-*, which the Monokai theme
+     defines; without these the light theme resolves them to nothing. */
+  --color-risk-baseline: var(--risk-baseline);
+  --color-risk-medium: var(--risk-medium);
+  --color-risk-high: var(--risk-high);
+  --color-risk-catastrophic: var(--risk-catastrophic);
+
   /* Typography */
   --font-header: 'Outfit', 'Inter', sans-serif;
   --font-body: 'Inter', sans-serif;

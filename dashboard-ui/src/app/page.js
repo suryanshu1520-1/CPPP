@@ -33,6 +33,7 @@ import {
   Tooltip as RechartsTooltip,
   CartesianGrid,
 } from 'recharts';
+import ValidationBanner from '@/components/ValidationBanner';
 import FiscalHeatmap from '@/components/FiscalHeatmap';
 import MoneyFlowSankey from '@/components/MoneyFlowSankey';
 import BidsDistributionHistogram from '@/components/BidsDistributionHistogram';
@@ -860,6 +861,9 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
             </button>
           </div>
         </header>
+
+        {/* T0.1: computed-metric surfaces only (macro/redflag/vendor); raw search stays clean */}
+        <ValidationBanner active={activeTab !== 'search'} />
 
         {loading && activeTab !== 'search' ? (
           <div style={{ display: 'flex', flex: 1, height: '65vh', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: '16px' }}>

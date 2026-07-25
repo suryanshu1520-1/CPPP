@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-07-25T20:22:05+05:30",
+  "verifier": "claude-code (independent of producing agent)",
+  "spec": "CANONICAL_SPEC.md v1.1",
+  "gates": {
+    "G1_org_coverage": {
+      "passed": true,
+      "detail": "4,921,050/4,921,960 raw AOC award rows mapped = 100.0% (gate >=80%)",
+      "coverage_pct": 99.98,
+      "measured_over": "aoc_tenders (raw), NOT award_winners"
+    },
+    "G2_zz_accounted": {
+      "passed": false,
+      "detail": "raw zz=87,627; quarantined=87,793; json-recovered=54,983; accounted=142,776 (162.9%); BOTH mapped AND quarantined=54,983 (must be 0); over-count=55,149",
+      "zz_raw": 87627,
+      "quarantined": 87793,
+      "recovered": 54983,
+      "contradictory": 54983
+    },
+    "G3_no_ghost_orgs": {
+      "passed": true,
+      "detail": "0 geographic/test tokens present as canonical orgs",
+      "count": 0,
+      "sample": []
+    },
+    "G4_vendor_schema": {
+      "passed": true,
+      "detail": "spec \u00a73 schema satisfied",
+      "missing": [],
+      "legacy_tables_present": []
+    },
+    "G5_clustering_ran": {
+      "passed": true,
+      "detail": "compression 37.6% (534,317->333,301); Larsen&Toubro identity probe -> 6 vendor_ids (baseline 8.5% / 4 ids; ceiling 6 allows genuine subsidiaries + unmerged typos)",
+      "compression_pct": 37.62,
+      "lt_vendor_ids": 6
+    },
+    "G6_review_value_ranked": {
+      "passed": true,
+      "detail": "500/500 rows carry a non-zero value; first-50 value-descending=True",
+      "nonzero": 500,
+      "rows": 500,
+      "descending": true
+    },
+    "G7_no_silent_drops": {
+      "passed": true,
+      "detail": "phase-2 reason codes present: {'ORG_PLACEHOLDER': 87793, 'VENDOR_UNRESOLVABLE': 1142}",
+      "all_codes": {
+        "DATE_IMPOSSIBLE_YEAR": 4721,
+        "ID_GARBAGE": 3373,
+        "ORG_PLACEHOLDER": 87793,
+        "VENDOR_UNRESOLVABLE": 1142
+      }
+    },
+    "G8_fused_winners_split": {
+      "passed": true,
+      "detail": "0 canonical names still contain >=2 'M/S' markers (was 5,089)",
+      "fused": 0
+    },
+    "G9_no_generic_hubs": {
+      "passed": true,
+      "detail": "generic-token hubs hold 0 aliases (0.0%); largest cluster = 386 aliases (ceiling 2,000)",
+      "hub_aliases": 0,
+      "largest_cluster": 386
+    },
+    "G10_no_comma_fused_vendors": {
+      "passed": true,
+      "detail": "0 alias strings still contain a comma (0.0%) \u2014 unsplit multi-winner strings entering vendor resolution as single entities",
+      "fused": 0
+    },
+    "G11_no_cross_region_merge": {
+      "passed": true,
+      "detail": "0 org_ids span multiple state tokens; 0 geographic tokens absorbed into differently-named orgs",
+      "spanning": 0,
+      "absorbed": 0
+    }
+  },
+  "gates_passed": 10,
+  "gates_total": 11,
+  "overall_gate_passed": false
+}

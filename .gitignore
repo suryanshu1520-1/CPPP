@@ -60,4 +60,6 @@ scripts/sql_output/
 .autoclaw/
 
 # Tri-Agent temporary state files
-.tri_agent/
+.tri_agent/
+# Local machine-specific Claude Code settings (absolute paths, per-user permissions)
+.claude/settings.local.json

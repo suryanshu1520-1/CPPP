@@ -1,0 +1,48 @@
+{
+  "charter_task": "T0.3",
+  "generated_at": "2026-07-16T15:07:39.526536+00:00",
+  "audit_basis": "DATABASE_AUDIT.md (2026-07-16)",
+  "raw_dbs": [
+    {
+      "filename": "aoc_tenders.db",
+      "role": "award_of_contract",
+      "sha256": "ec8ef7711a17b7cae9e0414c2403b119a0a31c4dec49ed7055b38ec0df5f7586",
+      "file_size_bytes": 6594818048,
+      "file_modified_at": "2026-06-28T18:59:29.822320+00:00",
+      "scrape_window": "2026-06-18 to 2026-06-24",
+      "scraper_timezone": "CET/CEST (+02:00)",
+      "wal_sidecar_present": false,
+      "wal_sidecar_size_bytes": 0,
+      "shm_sidecar_present": false,
+      "immutable_archive": true,
+      "page_size_bytes": 4096,
+      "page_count": 1610063,
+      "journal_mode": "wal",
+      "tables": {
+        "aoc_list_queue": 426526,
+        "aoc_tenders": 4921960,
+        "aoc_details": 4540739
+      }
+    },
+    {
+      "filename": "tenders_vps.db",
+      "role": "tender_notices",
+      "sha256": "b1994cfb6dd2d5da9ed1d9ac8d6bbc7083178f155e92a65628e87a38e4c64d01",
+      "file_size_bytes": 6672879616,
+      "file_modified_at": "2026-06-28T19:00:53.023217+00:00",
+      "scrape_window": "2026-06-16 to 2026-06-17",
+      "scraper_timezone": "CET/CEST (+02:00)",
+      "wal_sidecar_present": false,
+      "wal_sidecar_size_bytes": 0,
+      "shm_sidecar_present": false,
+      "immutable_archive": true,
+      "page_size_bytes": 4096,
+      "page_count": 1629121,
+      "journal_mode": "wal",
+      "tables": {
+        "tender_details": 3178485,
+        "tenders": 3952191
+      }
+    }
+  ]
+}

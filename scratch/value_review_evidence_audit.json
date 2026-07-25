@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-07-25T16:09:44+05:30",
+  "method": "evidence re-derived from sealed archives; verdicts not trusted",
+  "rows": 503,
+  "verdicts": {
+    "excluded": 312,
+    "verified": 189,
+    "corrected": 2
+  },
+  "rules": {
+    "R1_excluded_garbage": 15,
+    "R6_excluded_unverifiable": 297,
+    "R7_verified_portal_g1": 2,
+    "R8_corrected_portal_g1": 2,
+    "R2_verified_title": 53,
+    "R5_verified_keyword": 134
+  },
+  "evidence_failures": [],
+  "failure_count": 0,
+  "source_proven": 57,
+  "plausibility_only": 134,
+  "plausibility_note": "R5 rows pass a keyword + magnitude sanity test only. They are NOT source-confirmed and must carry that caveat wherever published.",
+  "all_evidence_reproduced": true
+}
