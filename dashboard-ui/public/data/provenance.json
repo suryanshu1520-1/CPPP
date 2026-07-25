@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "generated_at": "2026-07-25T22:07:33+05:30",
+  "spec": "CANONICAL_SPEC.md v1.2",
+  "source": "tendertrace_staging.db derived from sealed raw archives",
+  "raw_archives": [],
+  "quarantine_by_reason": {
+    "DATE_IMPOSSIBLE_YEAR": 4721,
+    "DATE_NEGATIVE_DURATION": 11264,
+    "ID_GARBAGE": 3373,
+    "ORG_PLACEHOLDER": 32810,
+    "VENDOR_UNRESOLVABLE": 1142
+  },
+  "quarantine_total": 53310,
+  "vendors_resolved": 333301,
+  "vendor_aliases": 534317,
+  "orgs_canonical": 27642,
+  "outliers_excluded": 312,
+  "known_limitations": [
+    "Entity resolution under re-validation; typo variants may remain unmerged (understates concentration).",
+    "Of 191 accepted outlier verdicts, 57 are source-proven and 134 pass a plausibility test only.",
+    "Bid windows require a linked notice at confidence >= 0.85; unlinked awards omit that component."
+  ]
+}

@@ -6,14 +6,23 @@ export async function GET() {
     const stats = await fetchR2Json('macro_stats.json');
     return NextResponse.json(stats);
   } catch (error) {
-    console.error('Error fetching macro stats from R2:', error);
-    return NextResponse.json({
-      success: true,
-      totalValue: 742000000000, 
-      totalContracts: 8874151,
-      avgBids: 3.69,
-      singleBidRate: 7.8,
-      criticalFlags: 654210
-    });
+    // Previously this returned invented figures (742000000000 total value,
+    // 8874151 contracts, 7.8% single-bid) with success:true, so a data outage
+    // was indistinguishable from real procurement statistics. On a deploy
+    // missing public/data that is what the public would have read.
+    //
+    // A transparency tool must never manufacture the numbers it exists to
+    // scrutinise. Fail visibly instead: the UI can render an outage state, but
+    // it cannot be handed fiction it has no way to detect.
+    console.error('macro-stats unavailable:', error);
+    return NextResponse.json(
+      {
+        success: false,
+        error: 'data_unavailable',
+        message:
+          'Procurement statistics are temporarily unavailable. No figures are shown rather than estimates.',
+      },
+      { status: 503 },
+    );
   }
 }

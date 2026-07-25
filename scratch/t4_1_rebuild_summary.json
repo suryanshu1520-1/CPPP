@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-07-25T22:00:21+05:30",
+  "rows": 4540739,
+  "award_class": {
+    "zero_bid": 68624,
+    "single_bid": 582857,
+    "competitive": 3831508,
+    "unknown": 57750
+  },
+  "single_bid_rate_pct": 13.2,
+  "population_pct": {
+    "bids_received": 98.7,
+    "published_ts": 100.0,
+    "award_delay_days": 99.7
+  },
+  "value_status": {
+    "clean": 4463250,
+    "corrected": 2,
+    "excluded": 312,
+    "missing": 77175
+  },
+  "negative_delay_quarantined": 11264
+}

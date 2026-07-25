@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "source": "cleaned",
+  "generated_at": "2026-07-25T22:07:33+05:30",
+  "data": [
+    {
+      "department": "Food Corporation of India||Head Quarters,FCI,MFPD||Finance Dn,HQ,FCI",
+      "name": "Food Corporation of India||Head Quarters,FCI,MFPD||Finance Dn,HQ,FCI",
+      "value": 12926821907000.0,
+      "contracts": 67
+    },
+    {
+      "department": "Food Corporation of India||Head Quarters,FCI,MFPD",
+      "name": "Food Corporation of India||Head Quarters,FCI,MFPD",
+      "value": 3418369904578.26,
+      "contracts": 116
+    },
+    {
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "name": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 2416035709109.99,
+      "contracts": 609
+    },
+    {
+      "department": "BPCL",
+      "name": "BPCL",
+      "value": 1204342000738.42,
+      "contracts": 905
+    },
+    {
+      "department": "National Highways Authority of India||Head Office - NHAI||Technical - NHAI",
+      "name": "National Highways Authority of India||Head Office - NHAI||Technical - NHAI",
+      "value": 947673456469.69,
+      "contracts": 239
+    },
+    {
+      "department": "HINDUSTAN PETROLEUM CORPORATION LTD",
+      "name": "HINDUSTAN PETROLEUM CORPORATION LTD",
+      "value": 819260829232.4,
+      "contracts": 101513
+    },
+    {
+      "department": "Gail India Ltd.",
+      "name": "Gail India Ltd.",
+      "value": 426819431258.49,
+      "contracts": 5355
+    },
+    {
+      "department": "Rural Works Department - Bihar",
+      "name": "Rural Works Department - Bihar",
+      "value": 418212763595.12,
+      "contracts": 4617
+    },
+    {
+      "department": "South Eastern Coalfields Limited||SECL Hqtrs||HQ_CMC",
+      "name": "South Eastern Coalfields Limited||SECL Hqtrs||HQ_CMC",
+      "value": 386405452007.13,
+      "contracts": 485
+    },
+    {
+      "department": "NHPC Limited||Corporate Office-Faridabad-NHPC||Contract-Civil-CO-NHPC",
+      "name": "NHPC Limited||Corporate Office-Faridabad-NHPC||Contract-Civil-CO-NHPC",
+      "value": 351971100290.25,
+      "contracts": 195
+    },
+    {
+      "department": "Damodar Valley Corporation||HQ Kolkata - DVC||C and M",
+      "name": "Damodar Valley Corporation||HQ Kolkata - DVC||C and M",
+      "value": 322367379459.86,
+      "contracts": 213
+    },
+    {
+      "department": "NTPC Ltd.",
+      "name": "NTPC Ltd.",
+      "value": 315684279887.59,
+      "contracts": 63366
+    },
+    {
+      "department": "Western Coalfields Limited||HQ||HQ_Mining",
+      "name": "Western Coalfields Limited||HQ||HQ_Mining",
+      "value": 313524648852.71,
+      "contracts": 287
+    },
+    {
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "name": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 278908026585.18,
+      "contracts": 113
+    },
+    {
+      "department": "Nuclear Power Corporation Of India Limited||Corporate Head Quarters - NPCIL",
+      "name": "Nuclear Power Corporation Of India Limited||Corporate Head Quarters - NPCIL",
+      "value": 255738717176.0,
+      "contracts": 2
+    },
+    {
+      "department": "Delhi Metro Rail Corporation Limited||ED/Contracts - DMRC",
+      "name": "Delhi Metro Rail Corporation Limited||ED/Contracts - DMRC",
+      "value": 252462310530.47,
+      "contracts": 406
+    },
+    {
+      "department": "Mahanadi Coalfields Limited||HQ CMC||CMC",
+      "name": "Mahanadi Coalfields Limited||HQ CMC||CMC",
+      "value": 245745283470.17,
+      "contracts": 148
+    },
+    {
+      "department": "Airports Authority of India||CHQ - AAI||Engineering Civil - AAI",
+      "name": "Airports Authority of India||CHQ - AAI||Engineering Civil - AAI",
+      "value": 237072325593.2,
+      "contracts": 418
+    },
+    {
+      "department": "National High Speed Rail Corporation Limited||NHSRCL - JICA Tenders",
+      "name": "National High Speed Rail Corporation Limited||NHSRCL - JICA Tenders",
+      "value": 231876347621.78,
+      "contracts": 18
+    },
+    {
+      "department": "IndianOil||Marketing||Marketing HO||Contract Cell",
+      "name": "IndianOil||Marketing||Marketing HO||Contract Cell",
+      "value": 230248982754.35,
+      "contracts": 1205
+    },
+    {
+      "department": "MAHANADI COALFIELDS LIMITED||HQ FINANCE||FINANCE",
+      "name": "MAHANADI COALFIELDS LIMITED||HQ FINANCE||FINANCE",
+      "value": 222708600010.0,
+      "contracts": 82
+    },
+    {
+      "department": "NHPC Limited/NHPC-Corporate Office, Faridabad/IT and C Division",
+      "name": "NHPC Limited/NHPC-Corporate Office, Faridabad/IT and C Division",
+      "value": 202829694531.0,
+      "contracts": 127
+    },
+    {
+      "department": "Northern Coalfields Limited||NCL-Headquarters||HQ_CMC",
+      "name": "Northern Coalfields Limited||NCL-Headquarters||HQ_CMC",
+      "value": 189184743462.3,
+      "contracts": 93
+    },
+    {
+      "department": "Eastern Coalfields Limited||ECL_Head quarter ||HQ_CMC",
+      "name": "Eastern Coalfields Limited||ECL_Head quarter ||HQ_CMC",
+      "value": 172688087973.46,
+      "contracts": 166
+    },
+    {
+      "department": "Chennai Metro Rail Limited||Contract Management Department - CMRL",
+      "name": "Chennai Metro Rail Limited||Contract Management Department - CMRL",
+      "value": 167105606663.75,
+      "contracts": 104
+    }
+  ]
+}

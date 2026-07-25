@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "source": "tendertrace_staging.db (cleaned)",
+  "generated_at": "2026-07-25T22:07:33+05:30",
+  "totalValue": 60501811879174.29,
+  "totalContracts": 4540739,
+  "avgBids": 4.97,
+  "singleBidRate": 13.2,
+  "criticalFlags": 582857,
+  "excludedOutliers": 312,
+  "quarantinedRows": 53310,
+  "disclosure": "312 outlier awards excluded from totals as unverifiable; 53,310 rows quarantined with reason codes. Entity resolution under re-validation."
+}

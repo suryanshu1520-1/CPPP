@@ -1,0 +1,907 @@
+{
+  "success": true,
+  "source": "cleaned",
+  "generated_at": "2026-07-25T22:07:33+05:30",
+  "data": [
+    {
+      "tenderId": "PSER-SCT-KLN-C1865-17",
+      "internalId": "PSER-SCT-KLN-C1865-17",
+      "title": "PACKAGE-12- CONSTRUCTION OF 275 M TALL TWIN FLUE GRP LINER RCC CHIMNEY AND OTHER INCIDENTALS COMPLETE AS DETAILED IN THE",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 1320000000000.0,
+      "bids": 1,
+      "delay_days": 78.0
+    },
+    {
+      "tenderId": "PSER-SCT-KLN-C1852-17",
+      "internalId": "PSER-SCT-KLN-C1852-17",
+      "title": "Package-3- Civil, Structural And Architectural Works for Plant road AND drain for 2x660 MW Maitree STPP, Rampal, Banglad",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 1013603416000.0,
+      "bids": 1,
+      "delay_days": 136.0
+    },
+    {
+      "tenderId": "0015K",
+      "internalId": "0015K",
+      "title": "Single EPC package of NLC Talabira Thermal Power Project in two Sections for 3x800 MW NLC Talabira Thermal Power Project",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 182550000000.0,
+      "bids": 1,
+      "delay_days": 1148.0
+    },
+    {
+      "tenderId": "CC-IV/CO-74/PR12919/39/2019",
+      "internalId": "CC-IV/CO-74/PR12919/39/2019",
+      "title": "Construction of Access roads to Project Dam Site, Left Bank Road Network, Dibang Bridges, Dam site Right Bank Road Netwo",
+      "department": "NHPC Limited||Corporate Office-Faridabad-NHPC||Contract-Civil-CO-NHPC",
+      "value": 166221279786.0,
+      "bids": 1,
+      "delay_days": 1313.0
+    },
+    {
+      "tenderId": "DVC/CandM/Engg/KTPS 2X800MW/EPC/IPHB",
+      "internalId": "DVC/CandM/Engg/KTPS 2X800MW/EPC/IPHB",
+      "title": "EPC PACKAGE FOR KODERMA THERMAL POWER STATION PHASE-II (2x800MW)",
+      "department": "Damodar Valley Corporation||HQ Kolkata - DVC||C and M",
+      "value": 112711864407.0,
+      "bids": 1,
+      "delay_days": 400.0
+    },
+    {
+      "tenderId": "DVC/CandM/Engg/KTPS 2X800MW/EPC/IPHB",
+      "internalId": "DVC/CandM/Engg/KTPS 2X800MW/EPC/IPHB",
+      "title": "EPC PACKAGE FOR KODERMA THERMAL POWER STATION PHASE-II (2x800MW)",
+      "department": "Damodar Valley Corporation||HQ Kolkata - DVC||C and M",
+      "value": 112711864407.0,
+      "bids": 1,
+      "delay_days": 400.0
+    },
+    {
+      "tenderId": "03/HPGCL/DCRTPP/EPC/800MW",
+      "internalId": "03/HPGCL/DCRTPP/EPC/800MW",
+      "title": "1X800 MW SUPER CRITICAL EXPANSION UNIT&ampamp#x0d\nDEEN BANDHU CHHOTU RAM THERMAL POWER PLANT&ampamp#x0d\nYAMUNA NAGAR, HA",
+      "department": "Unresolved",
+      "value": 69000000000.0,
+      "bids": 1,
+      "delay_days": 401.0
+    },
+    {
+      "tenderId": "AEGCL/AIIB/PKGIIB/2023",
+      "internalId": "AEGCL/AIIB/PKGIIB/2023",
+      "title": "Construction of 132/33KVGIS at Titabor and  AIS at Chabua along with associated Transmission Lines",
+      "department": "Unresolved",
+      "value": 43100000000.0,
+      "bids": 1,
+      "delay_days": 500.0
+    },
+    {
+      "tenderId": "PSER-SCT-KLN-Q1844-17",
+      "internalId": "PSER-SCT-KLN-Q1844-17",
+      "title": "Providing Services Of Field Quality Assurance Engineer For Different Working Areas for Unit- 1 AND 2 At 2x660 MW Units, ",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 17112000000.0,
+      "bids": 1,
+      "delay_days": 211.0
+    },
+    {
+      "tenderId": "08 (2nd Call)/G/CE/2022-23/3628",
+      "internalId": "08 (2nd Call)/G/CE/2022-23/3628",
+      "title": "Construction operation and maintenance of Handia Barrage, Power House and piped irrigation system along with all ancilla",
+      "department": "Unresolved",
+      "value": 11934200000.0,
+      "bids": 1,
+      "delay_days": 137.0
+    },
+    {
+      "tenderId": "273/MPMRCL/2021/Package IN-03",
+      "internalId": "273/MPMRCL/2021/Package IN-03",
+      "title": "Design and Construction of Elevated Viaduct&#x0d\nbetween Ch.14 488 and Ch.25 415, viaduct&#x0d\nconnecting Depot leading ",
+      "department": "Madhya Pradesh Metro Rail Corporation Limited",
+      "value": 10349000000.0,
+      "bids": 1,
+      "delay_days": 324.0
+    },
+    {
+      "tenderId": "AAI/CHQ/CNS-OM/FTI-01/2017",
+      "internalId": "AAI/CHQ/CNS-OM/FTI-01/2017",
+      "title": "AAI invites sealed Tenders from interested bidders for the Establishment of Futuristic Tele-Communication Infrastructure",
+      "department": "Airports Authority of India||CHQ - AAI||CNS-OM - AAI",
+      "value": 9475431509.0,
+      "bids": 1,
+      "delay_days": 468.0
+    },
+    {
+      "tenderId": "0016 K",
+      "internalId": "0016 K",
+      "title": "Flue Gas Desulphurization (FGD) System Package (NTA4) for 2x500MW Neyveli New Thermal Power Project (NNTPP)",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 9148902993.0,
+      "bids": 1,
+      "delay_days": 418.0
+    },
+    {
+      "tenderId": "134-165/Proc./MPJNM/2022-23",
+      "internalId": "134-165/Proc./MPJNM/2022-23",
+      "title": "Engineering Procurement Construction Testing Commissioning Trial Run and Operation and Maintenance of Various Components",
+      "department": "Unresolved",
+      "value": 8482900000.0,
+      "bids": 1,
+      "delay_days": 118.0
+    },
+    {
+      "tenderId": "134-165/Proc./MPJNM/2022-23",
+      "internalId": "134-165/Proc./MPJNM/2022-23",
+      "title": "Engineering Procurement Construction Testing Commissioning Trial Run and Operation and Maintenance of Various Components",
+      "department": "Unresolved",
+      "value": 8482900000.0,
+      "bids": 1,
+      "delay_days": 118.0
+    },
+    {
+      "tenderId": "134-165/Proc./MPJNM/2022-23",
+      "internalId": "134-165/Proc./MPJNM/2022-23",
+      "title": "Engineering Procurement Construction Testing Commissioning Trial Run and Operation and Maintenance of Various Components",
+      "department": "Unresolved",
+      "value": 8482900000.0,
+      "bids": 1,
+      "delay_days": 118.0
+    },
+    {
+      "tenderId": "0027G dt. 08.08.2018",
+      "internalId": "0027G dt. 08.08.2018",
+      "title": "Borrowing of Rs. 821 crores for Neyveli New Thermal Power Project NNTPP",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 8210000000.0,
+      "bids": 1,
+      "delay_days": 76.0
+    },
+    {
+      "tenderId": "RFP Identification No.07/2023-24",
+      "internalId": "RFP Identification No.07/2023-24",
+      "title": "Construction of H.L.Bridge over Luna at 5th Km on Belar Nuagaon- Teragaon- Mahakalapara road in the District of Kendrapa",
+      "department": "Unresolved",
+      "value": 7776163845.0,
+      "bids": 1,
+      "delay_days": 292.0
+    },
+    {
+      "tenderId": "RFP Identification No.07/2023-24",
+      "internalId": "RFP Identification No.07/2023-24",
+      "title": "Construction of H.L.Bridge over Luna at 5th Km on Belar Nuagaon- Teragaon- Mahakalapara road in the District of Kendrapa",
+      "department": "Unresolved",
+      "value": 7776163845.0,
+      "bids": 1,
+      "delay_days": 292.0
+    },
+    {
+      "tenderId": "Recal PB10-048",
+      "internalId": "Recal PB10-048",
+      "title": "Up gradation of link road (A) Braich to Dhollan (MDR-51) (B) Sohian to NH-95 under PMGSY",
+      "department": "Agriculture/Punjab Mandi Board/South/Civil Division, Ludhiana",
+      "value": 7758697196.0,
+      "bids": 1,
+      "delay_days": 64.0
+    },
+    {
+      "tenderId": "PSER-PUR-PMX-351-VII-061",
+      "internalId": "PSER-PUR-PMX-351-VII-061",
+      "title": "SUPPLY OF 27896 MT REINFORCEMENT STEEL FOR 2X660 MW MAITREE STPP AT BAGERHAT, BANGLADESH.",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 7510638167.0,
+      "bids": 1,
+      "delay_days": 20.0
+    },
+    {
+      "tenderId": "PSER-PUR-PMX-351-VII-061",
+      "internalId": "PSER-PUR-PMX-351-VII-061",
+      "title": "SUPPLY OF 27896 MT REINFORCEMENT STEEL FOR 2X660 MW MAITREE STPP AT BAGERHAT, BANGLADESH.",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 7510638167.0,
+      "bids": 1,
+      "delay_days": 20.0
+    },
+    {
+      "tenderId": "IRCON/3026/MAHSR/T-2/T/Rails/",
+      "internalId": "IRCON/3026/MAHSR/T-2/T/Rails/",
+      "title": "Manufacture, supply, transportation of JIS 60kg Rails, JIS 50kgN Rails Standard, 25m length as per JIS E 1101  and 60 to",
+      "department": "IRCON International Limited||Corporate Head Quarters-New Delhi - IRCON||Business Development - IRCON",
+      "value": 7488593793.31,
+      "bids": 1,
+      "delay_days": 239.0
+    },
+    {
+      "tenderId": "ZW5CC26001",
+      "internalId": "ZW5CC26001",
+      "title": "Hiring of Operation and Maintenance Services for ONGC owned MSV Samudra Sevak and DSV Samudra Prabha",
+      "department": "Oil and Natural Gas Corporation Limited||Central Procurement Department - ONGC||LOGISTICS AND PRODUCTION GROUP - ONGC",
+      "value": 7406647128.0,
+      "bids": 1,
+      "delay_days": 90.0
+    },
+    {
+      "tenderId": "CPCL - CBRP 0519",
+      "internalId": "CPCL - CBRP 0519",
+      "title": "Providing PMC/EPCM Consultancy Services for CPCLs 9 MMTPA Cauvery Basin Refinery (CBR) Project at Nagapattinam, Tamilnad",
+      "department": "CPCL,DGM(M and C)||Projects Contracts||Sr. Mgr cum Mgr.,Projects Contracts||Sr. Officer cum Er.,Projects Contracts",
+      "value": 7404150785.7,
+      "bids": 1,
+      "delay_days": 560.0
+    },
+    {
+      "tenderId": "CPCL - CBRP 0519",
+      "internalId": "CPCL - CBRP 0519",
+      "title": "Providing PMC/EPCM Consultancy Services for CPCLs 9 MMTPA Cauvery Basin Refinery (CBR) Project at Nagapattinam, Tamilnad",
+      "department": "CPCL,DGM(M and C)||Projects Contracts||Sr. Mgr cum Mgr.,Projects Contracts||Sr. Officer cum Er.,Projects Contracts",
+      "value": 7404150785.7,
+      "bids": 1,
+      "delay_days": 560.0
+    },
+    {
+      "tenderId": "RS15",
+      "internalId": "RS15",
+      "title": "Design Manufacture Supply Testing Commissioning of 80 Numbers BG Cars compatible with existing RS1 type cars supplied by",
+      "department": "Delhi Metro Rail Corporation Limited||CEE/Rolling Stock-I - DMRC",
+      "value": 7295588947.0,
+      "bids": 1,
+      "delay_days": 358.0
+    },
+    {
+      "tenderId": "RS15",
+      "internalId": "RS15",
+      "title": "Design Manufacture Supply Testing Commissioning of 80 Numbers BG Cars compatible with existing RS1 type cars supplied by",
+      "department": "Delhi Metro Rail Corporation Limited||CEE/Rolling Stock-I - DMRC",
+      "value": 7295588947.0,
+      "bids": 1,
+      "delay_days": 358.0
+    },
+    {
+      "tenderId": "RS15",
+      "internalId": "RS15",
+      "title": "Design Manufacture Supply Testing Commissioning of 80 Numbers BG Cars compatible with existing RS1 type cars supplied by",
+      "department": "Delhi Metro Rail Corporation Limited||CEE/Rolling Stock-I - DMRC",
+      "value": 7295588947.0,
+      "bids": 1,
+      "delay_days": 358.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/SEC-II/AT/G/MARC 240Te/21-22/34",
+      "internalId": "SECL/BSP/MMW/SEC-II/AT/G/MARC 240Te/21-22/34",
+      "title": "Contract for Maintenance and repair of 44 Nos CAT793D Model 240Te Dumpers (Gevra OCP - 16 Nos, Dipka OCP-08 Nos and KSM ",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 6879400000.0,
+      "bids": 1,
+      "delay_days": 192.0
+    },
+    {
+      "tenderId": "HSCC/PMSSY/AIIMS/Kalyani/ HandA/2018",
+      "internalId": "HSCC/PMSSY/AIIMS/Kalyani/ HandA/2018",
+      "title": "Construction of Hospital and Academic Campus at All India Institute of Medical Sciences, Kalyani West Bengal",
+      "department": "HSCC(I) Ltd||HSCC(I)Ltd-Corporate Office",
+      "value": 6519944867.05,
+      "bids": 1,
+      "delay_days": 79.0
+    },
+    {
+      "tenderId": "NSSCDCL/TENDER/01/2018-19 dated 25/04/2018",
+      "internalId": "NSSCDCL/TENDER/01/2018-19 dated 25/04/2018",
+      "title": "Design and Construction of Roads, Bridges, Culverts, sidewalks, MEP works on Tender SURE Concepts for ABD area under Nag",
+      "department": "Unresolved",
+      "value": 6500000000.0,
+      "bids": 1,
+      "delay_days": 240.0
+    },
+    {
+      "tenderId": "UJJAIN/566/26.02.2024",
+      "internalId": "UJJAIN/566/26.02.2024",
+      "title": "Single group of 141 composite liquor shops in district ujjain",
+      "department": "Unresolved",
+      "value": 6351133333.0,
+      "bids": 1,
+      "delay_days": 34.0
+    },
+    {
+      "tenderId": "CO CONTS/0009H/NTPL/FGD/2019 dt.02.03.2019",
+      "internalId": "CO CONTS/0009H/NTPL/FGD/2019 dt.02.03.2019",
+      "title": "Flue Gas Desulphurization for NLC Tamil Nadu Power Ltd.,",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 6315000000.0,
+      "bids": 1,
+      "delay_days": 369.0
+    },
+    {
+      "tenderId": "GM(EnM)/e-Tender/Amrapali CHP/23/491 dtd 11.7.2023",
+      "internalId": "GM(EnM)/e-Tender/Amrapali CHP/23/491 dtd 11.7.2023",
+      "title": "Planning, Design, Engineering, Construction, Fabrication, Erection, Supply, Installation, Testing, Trial Run and Commiss",
+      "department": "Central Coalfields Limited||HQ E and M",
+      "value": 5923600000.0,
+      "bids": 1,
+      "delay_days": 211.0
+    },
+    {
+      "tenderId": "HSCC/PMSSY/AIIMS/Nagpur/ HandA/2018",
+      "internalId": "HSCC/PMSSY/AIIMS/Nagpur/ HandA/2018",
+      "title": "Construction of Hospital  and Academic Campus at All India Institute of Medical Sciences, Nagpur, Maharashtra",
+      "department": "HSCC(I) Ltd||HSCC(I)Ltd-Corporate Office",
+      "value": 5829945460.75,
+      "bids": 1,
+      "delay_days": 79.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/APS/Motor Grader/01    Dt. 12/04/23",
+      "internalId": "SECL/BSP/MMW/APS/Motor Grader/01    Dt. 12/04/23",
+      "title": "Design, manufacture, testing, delivery, on-site erection and commissioning of sel engine powered, pneumatic tyred 500-55",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 5784650809.62,
+      "bids": 1,
+      "delay_days": 195.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/APS/Motor Grader/01    Dt. 12/04/23",
+      "internalId": "SECL/BSP/MMW/APS/Motor Grader/01    Dt. 12/04/23",
+      "title": "Design, manufacture, testing, delivery, on-site erection and commissioning of sel engine powered, pneumatic tyred 500-55",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 5784650809.62,
+      "bids": 1,
+      "delay_days": 195.0
+    },
+    {
+      "tenderId": "CC/NT/W-TR/DOM/A06/24/16172",
+      "internalId": "CC/NT/W-TR/DOM/A06/24/16172",
+      "title": "400kV Transformer Package-4TR-08-BULK for procurement of 17 x 500 MVA, 400/220/33kV, 3-Ph Transformers 2 x 500 MVA, 400/",
+      "department": "Power Grid Corporation of India Limited",
+      "value": 5686692011.0,
+      "bids": 1,
+      "delay_days": 161.0
+    },
+    {
+      "tenderId": "WCL-ba3650-pur-e036-2015-16",
+      "internalId": "WCL-ba3650-pur-e036-2015-16",
+      "title": "As per NIT",
+      "department": "Western Coalfields Limited||BLP||BLP_MM",
+      "value": 5603611150.0,
+      "bids": 1,
+      "delay_days": 87.0
+    },
+    {
+      "tenderId": "CO CONTS/0037G/NNTPP/NTA-4FGD/RT dt.19.12.18",
+      "internalId": "CO CONTS/0037G/NNTPP/NTA-4FGD/RT dt.19.12.18",
+      "title": "Flue Gas Desuphurization Package - FGD System - 2 x 500 MW - NNTPP",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 5565000000.0,
+      "bids": 1,
+      "delay_days": 249.0
+    },
+    {
+      "tenderId": "CO CONTS/0037G/NNTPP/NTA-4FGD/RT dt.19.12.18",
+      "internalId": "CO CONTS/0037G/NNTPP/NTA-4FGD/RT dt.19.12.18",
+      "title": "Flue Gas Desuphurization Package - FGD System - 2 x 500 MW - NNTPP",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 5565000000.0,
+      "bids": 1,
+      "delay_days": 249.0
+    },
+    {
+      "tenderId": "RHQCC16002",
+      "internalId": "RHQCC16002",
+      "title": "CONSULTANCY SERVICES FOR BS VI PROJECT AT IOCL REFINERIES",
+      "department": "IndianOil||Refineries||Refineries HQ||Contracts",
+      "value": 5454632000.0,
+      "bids": 1,
+      "delay_days": 1252.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/SEC-II/APS/42Cu Mtr./50",
+      "internalId": "SECL/BSP/MMW/SEC-II/APS/42Cu Mtr./50",
+      "title": "Repair and maintenance as per OEM recommendation towards maintaining 03 Nos. 42 Cu. Mtr., ER Shovel&#x0d\nModel 495 HD (a",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 5212614600.0,
+      "bids": 1,
+      "delay_days": 128.0
+    },
+    {
+      "tenderId": "0006D",
+      "internalId": "0006D",
+      "title": "Removal of Overburden Interburden consisting of all kinds overburden strata of quantity of 72mm using HEMM",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 5058518400.0,
+      "bids": 1,
+      "delay_days": 133.0
+    },
+    {
+      "tenderId": "CO Conts/0013E/TN Solar/RTL/e-conts dt. 02.05.2017",
+      "internalId": "CO Conts/0013E/TN Solar/RTL/e-conts dt. 02.05.2017",
+      "title": "Borrowing upto Rs. 1406 crores for Solar Power Projects in Tamil Nadu -500 MW",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 5000000000.0,
+      "bids": 1,
+      "delay_days": 93.0
+    },
+    {
+      "tenderId": "CMM/MEQ/10-33-2-1102",
+      "internalId": "CMM/MEQ/10-33-2-1102",
+      "title": "Design, Analysis, Preparation of Drawings, Documents, Procedures, Procurement of Materials, Manufacture, Assembly, Inspe",
+      "department": "Nuclear Power Corporation of India Limited",
+      "value": 4869200000.0,
+      "bids": 1,
+      "delay_days": 526.0
+    },
+    {
+      "tenderId": "2301-2Group Indore 01/07/2020",
+      "internalId": "2301-2Group Indore 01/07/2020",
+      "title": "IND/F-1/Indore-A",
+      "department": "Unresolved",
+      "value": 4776430683.0,
+      "bids": 1,
+      "delay_days": 2.0
+    },
+    {
+      "tenderId": "502_21.02.2025",
+      "internalId": "502_21.02.2025",
+      "title": "88 Composite Liquor Shops",
+      "department": "Unresolved",
+      "value": 4752073241.0,
+      "bids": 1,
+      "delay_days": 38.0
+    },
+    {
+      "tenderId": "502_21.02.2025",
+      "internalId": "502_21.02.2025",
+      "title": "88 Composite Liquor Shops",
+      "department": "Unresolved",
+      "value": 4752073241.0,
+      "bids": 1,
+      "delay_days": 38.0
+    },
+    {
+      "tenderId": "19000033-HB-11919",
+      "internalId": "19000033-HB-11919",
+      "title": "MISC STATIONARY and OTHE ITEMS-STL",
+      "department": "HINDUSTAN PETROLEUM CORPORATION LTD",
+      "value": 4684026159.27,
+      "bids": 1,
+      "delay_days": 120.0
+    },
+    {
+      "tenderId": "1000440719",
+      "internalId": "1000440719",
+      "title": "EPCM services for Petro Resid Fluidized Catalytic Cracking (PRFCC) unit and its associated facilities at BPCL Mumbai Ref",
+      "department": "BPCL",
+      "value": 4670686620.0,
+      "bids": 1,
+      "delay_days": 103.0
+    },
+    {
+      "tenderId": "RS16",
+      "internalId": "RS16",
+      "title": "DESIGN, MANUFACTURE, SUPPLY, TESTING AND COMMISSIONING OF 40 Nos. BROAD GAUGE CARS COMPATIBLE WITH EXISTING RS2 TYPE TRA",
+      "department": "Delhi Metro Rail Corporation Limited||CEE/Rolling Stock-I - DMRC",
+      "value": 4620000000.0,
+      "bids": 1,
+      "delay_days": 243.0
+    },
+    {
+      "tenderId": "CMM/OPS/70-31-9-3626",
+      "internalId": "CMM/OPS/70-31-9-3626",
+      "title": "Zircaloy components for Coolant Channel assemblies",
+      "department": "Nuclear Power Corporation Of India Limited||Corporate Head Quarters - NPCIL||Contracts and Materials Management-NPCIL",
+      "value": 4606010956.0,
+      "bids": 1,
+      "delay_days": 232.0
+    },
+    {
+      "tenderId": "CMM/OPS/70-31-9-3626",
+      "internalId": "CMM/OPS/70-31-9-3626",
+      "title": "Zircaloy components for Coolant Channel assemblies",
+      "department": "Nuclear Power Corporation Of India Limited||Corporate Head Quarters - NPCIL||Contracts and Materials Management-NPCIL",
+      "value": 4606010956.0,
+      "bids": 1,
+      "delay_days": 232.0
+    },
+    {
+      "tenderId": "RHQCC25064",
+      "internalId": "RHQCC25064",
+      "title": "Procurement of Enterprise Wide Unlimited License Agreement for Oracle Software Products from Ms Oracle India Private Lim",
+      "department": "IndianOil||Refineries||Refineries HQ||Contracts",
+      "value": 4537045796.95,
+      "bids": 1,
+      "delay_days": 269.0
+    },
+    {
+      "tenderId": "RHQCC25064",
+      "internalId": "RHQCC25064",
+      "title": "Procurement of Enterprise Wide Unlimited License Agreement for Oracle Software Products from Ms Oracle India Private Lim",
+      "department": "IndianOil||Refineries||Refineries HQ||Contracts",
+      "value": 4537045796.95,
+      "bids": 1,
+      "delay_days": 269.0
+    },
+    {
+      "tenderId": "CMRL/PH_II/SYS/CP13_C3_AES 02_ESC/2024",
+      "internalId": "CMRL/PH_II/SYS/CP13_C3_AES 02_ESC/2024",
+      "title": "Design Manufacture Supply Installation Testing and Commissioning of Heavy Duty Escalators and Travelators for CMRL Phase",
+      "department": "Chennai Metro Rail Limited||System Department - CMRL",
+      "value": 4536200000.0,
+      "bids": 1,
+      "delay_days": 619.0
+    },
+    {
+      "tenderId": "CMRL/PH_II/SYS/CP13_C3_AES 02_ESC/2024",
+      "internalId": "CMRL/PH_II/SYS/CP13_C3_AES 02_ESC/2024",
+      "title": "Design Manufacture Supply Installation Testing and Commissioning of Heavy Duty Escalators and Travelators for CMRL Phase",
+      "department": "Chennai Metro Rail Limited||System Department - CMRL",
+      "value": 4536200000.0,
+      "bids": 1,
+      "delay_days": 619.0
+    },
+    {
+      "tenderId": "CO/CONTS/0001C/Mine-IA/OB/2015, dt. 16.01.2015",
+      "internalId": "CO/CONTS/0001C/Mine-IA/OB/2015, dt. 16.01.2015",
+      "title": "Hiring of equipments for removal of all types of Overburden materials  of  65.6MM 3 in all kinds of strata, buried debri",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 4519174680.0,
+      "bids": 1,
+      "delay_days": 228.0
+    },
+    {
+      "tenderId": "CO CONTS/0023E/PV Solar/ICB/TN/2017 dt. 07.07.2017",
+      "internalId": "CO CONTS/0023E/PV Solar/ICB/TN/2017 dt. 07.07.2017",
+      "title": "Setting up of 709 MW AC Grid Interactive Solar PV Power Projects in Tamil Nadu State with a minimum size of 50 MW AC cap",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 4475300000.0,
+      "bids": 1,
+      "delay_days": 188.0
+    },
+    {
+      "tenderId": "GM(EnM)/e-Tender/22/1825 dated 30.07.2022",
+      "internalId": "GM(EnM)/e-Tender/22/1825 dated 30.07.2022",
+      "title": "Planning, Design, Engineering, Construction, Fabrication, Erection, Supply, Installation, Testing, Trial Run and Commiss",
+      "department": "Central Coalfields Limited||HQ E and M",
+      "value": 4427306429.0,
+      "bids": 1,
+      "delay_days": 244.0
+    },
+    {
+      "tenderId": "GM(EnM)/e-Tender/22/1825 dated 30.07.2022",
+      "internalId": "GM(EnM)/e-Tender/22/1825 dated 30.07.2022",
+      "title": "Planning, Design, Engineering, Construction, Fabrication, Erection, Supply, Installation, Testing, Trial Run and Commiss",
+      "department": "Central Coalfields Limited||HQ E and M",
+      "value": 4427306429.0,
+      "bids": 1,
+      "delay_days": 244.0
+    },
+    {
+      "tenderId": "CMM/FTP/00-33-01-1176",
+      "internalId": "CMM/FTP/00-33-01-1176",
+      "title": "Manufacture, Storage and ex-works supply of Steam Generators Forgings of material 20 MnMoNi55 for future 700 MWe PHW Rea",
+      "department": "Nuclear Power Corporation of India Limited",
+      "value": 4425000000.0,
+      "bids": 1,
+      "delay_days": 161.0
+    },
+    {
+      "tenderId": "J21-161-IREP",
+      "internalId": "J21-161-IREP",
+      "title": "RON Engine",
+      "department": "Bharat Petroleum Corporation Limited/KR (PROJ)/KR(PROJ)-Group 2",
+      "value": 4419197264.0,
+      "bids": 1,
+      "delay_days": 172.0
+    },
+    {
+      "tenderId": "UJJAIN/551/02.03.2020",
+      "internalId": "UJJAIN/551/02.03.2020",
+      "title": "104 Country liquor shops and 37 foreign liquor Shops  in UJJAIN DISTRICT GROUP",
+      "department": "Unresolved",
+      "value": 4385338900.0,
+      "bids": 1,
+      "delay_days": 27.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/SEC-II/RK/240T Dumper/55",
+      "internalId": "SECL/BSP/MMW/SEC-II/RK/240T Dumper/55",
+      "title": "Repair n maintenance with OEM/OPM spares, Consumables n Lubricants with recommended Grade/standard as per OEM manual, Re",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 4383995000.0,
+      "bids": 1,
+      "delay_days": 266.0
+    },
+    {
+      "tenderId": "SECL/BSP/MMW/SEC-II/RK/240T Dumper/55",
+      "internalId": "SECL/BSP/MMW/SEC-II/RK/240T Dumper/55",
+      "title": "Repair n maintenance with OEM/OPM spares, Consumables n Lubricants with recommended Grade/standard as per OEM manual, Re",
+      "department": "South Eastern Coalfields Limited||SECL_CRITICAL TENDERS",
+      "value": 4383995000.0,
+      "bids": 1,
+      "delay_days": 266.0
+    },
+    {
+      "tenderId": "0009G dt. 08.03.2018",
+      "internalId": "0009G dt. 08.03.2018",
+      "title": "Removal of all types of Overburden materials of 105 MM3 at Mine IA Neyveli",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 4381104000.0,
+      "bids": 1,
+      "delay_days": 96.0
+    },
+    {
+      "tenderId": "0009G dt. 08.03.2018",
+      "internalId": "0009G dt. 08.03.2018",
+      "title": "Removal of all types of Overburden materials of 105 MM3 at Mine IA Neyveli",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 4381104000.0,
+      "bids": 1,
+      "delay_days": 96.0
+    },
+    {
+      "tenderId": "AEGCL/PKG-P-II-A/2023/P-II-A",
+      "internalId": "AEGCL/PKG-P-II-A/2023/P-II-A",
+      "title": "Construction of 220/132kV, 2X160 MVA GIS at Rowta along with associated Transmission Lines",
+      "department": "Unresolved",
+      "value": 4370000000.0,
+      "bids": 1,
+      "delay_days": 500.0
+    },
+    {
+      "tenderId": "AEGCL/PKG-P-II-A/2023/P-II-A",
+      "internalId": "AEGCL/PKG-P-II-A/2023/P-II-A",
+      "title": "Construction of 220/132kV, 2X160 MVA GIS at Rowta along with associated Transmission Lines",
+      "department": "Unresolved",
+      "value": 4370000000.0,
+      "bids": 1,
+      "delay_days": 500.0
+    },
+    {
+      "tenderId": "Co Connts/0031D/PV Solar Power/ICB/TN/2016",
+      "internalId": "Co Connts/0031D/PV Solar Power/ICB/TN/2016",
+      "title": "setting up of Grid Interactive Solar PV Power Project under SDO mode for a minimum size of 50MW  AC capacity in a single",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 4343976100.0,
+      "bids": 1,
+      "delay_days": 101.0
+    },
+    {
+      "tenderId": "TPS1Expn/Cont/2500/LHS/T. No 48/2013-14d10-2-2014",
+      "internalId": "TPS1Expn/Cont/2500/LHS/T. No 48/2013-14d10-2-2014",
+      "title": "LHSOperation and maintenanceM 201416",
+      "department": "Neyveli Lignite Corporation Limited/Thermal Power Station - I Expansion, Neyveli/Contracts and Purchase",
+      "value": 4251216220.0,
+      "bids": 1,
+      "delay_days": 40.0
+    },
+    {
+      "tenderId": "07-10/T-22/RnM-162/GHPS/57",
+      "internalId": "07-10/T-22/RnM-162/GHPS/57",
+      "title": "Design, Engineering including Reverse Engineering, Manufacturing, Supply, Erection, Testing and Commissioning for Renova",
+      "department": "Unresolved",
+      "value": 4189027893.52,
+      "bids": 1,
+      "delay_days": 828.0
+    },
+    {
+      "tenderId": "CO CONTS/0004B/LTE/NTPL.COAL/2014 DT.30.04.2014",
+      "internalId": "CO CONTS/0004B/LTE/NTPL.COAL/2014 DT.30.04.2014",
+      "title": "SUPPLY OF ONE MILLION TON IMPORTED COAL",
+      "department": "Neyveli Lignite Corporation Limited/Corporate Office, Neyveli/Contracts and Purchase",
+      "value": 4185971136.0,
+      "bids": 1,
+      "delay_days": 104.0
+    },
+    {
+      "tenderId": "CO CONTS/0004B/LTE/NTPL.COAL/2014 DT.30.04.2014",
+      "internalId": "CO CONTS/0004B/LTE/NTPL.COAL/2014 DT.30.04.2014",
+      "title": "SUPPLY OF ONE MILLION TON IMPORTED COAL",
+      "department": "Neyveli Lignite Corporation Limited/Corporate Office, Neyveli/Contracts and Purchase",
+      "value": 4185971136.0,
+      "bids": 1,
+      "delay_days": 104.0
+    },
+    {
+      "tenderId": "IRCON/3026/MAHSR/T2/T/TOCOEJIJ",
+      "internalId": "IRCON/3026/MAHSR/T2/T/TOCOEJIJ",
+      "title": "Manufacture, supply, transportation and delivery of Turnouts, Crossovers, Expansion Joints and Insulated Joints as per J",
+      "department": "IRCON International Limited||Corporate Head Quarters-New Delhi - IRCON||Business Development - IRCON",
+      "value": 4133099256.0,
+      "bids": 1,
+      "delay_days": 405.0
+    },
+    {
+      "tenderId": "IRCON/3026/MAHSR/T2/T/TOCOEJIJ",
+      "internalId": "IRCON/3026/MAHSR/T2/T/TOCOEJIJ",
+      "title": "Manufacture, supply, transportation and delivery of Turnouts, Crossovers, Expansion Joints and Insulated Joints as per J",
+      "department": "IRCON International Limited||Corporate Head Quarters-New Delhi - IRCON||Business Development - IRCON",
+      "value": 4133099256.0,
+      "bids": 1,
+      "delay_days": 405.0
+    },
+    {
+      "tenderId": "3046",
+      "internalId": "3046",
+      "title": "ward no 11 const of cc road and rcc drain work at diffrent street",
+      "department": "Unresolved",
+      "value": 4122021002.0,
+      "bids": 1,
+      "delay_days": 738.0
+    },
+    {
+      "tenderId": "NCL/SGR/MMD/550 HP Motor Grader/121A1063/29",
+      "internalId": "NCL/SGR/MMD/550 HP Motor Grader/121A1063/29",
+      "title": "Supply installation commissioning of Wheeled Motor Grader of capacity Not less Than 500 HP alongwith spare parts and con",
+      "department": "Northern Coalfields Limited||NCL_CRITICAL TENDERS",
+      "value": 4046680000.0,
+      "bids": 1,
+      "delay_days": 283.0
+    },
+    {
+      "tenderId": "LI/18-19/1045/Lubes",
+      "internalId": "LI/18-19/1045/Lubes",
+      "title": "Supply of 12358.29 MTs of 101 no additive packages to various IOCL Lube Plants",
+      "department": "IndianOil||Marketing||Marketing HO||Lubes",
+      "value": 4035588775.0,
+      "bids": 1,
+      "delay_days": 182.0
+    },
+    {
+      "tenderId": "LI/18-19/1045/Lubes",
+      "internalId": "LI/18-19/1045/Lubes",
+      "title": "Supply of 12358.29 MTs of 101 no additive packages to various IOCL Lube Plants",
+      "department": "IndianOil||Marketing||Marketing HO||Lubes",
+      "value": 4035588775.0,
+      "bids": 1,
+      "delay_days": 182.0
+    },
+    {
+      "tenderId": "LI/18-19/1045/Lubes",
+      "internalId": "LI/18-19/1045/Lubes",
+      "title": "Supply of 12358.29 MTs of 101 no additive packages to various IOCL Lube Plants",
+      "department": "IndianOil||Marketing||Marketing HO||Lubes",
+      "value": 4035588775.0,
+      "bids": 1,
+      "delay_days": 182.0
+    },
+    {
+      "tenderId": "05/51/I/0021/DMER/001",
+      "internalId": "05/51/I/0021/DMER/001",
+      "title": "APPOINTMENT OF EPC CONTRACTOR FOR CONSTRUCTION OF 100 SEATS GOVERNMENT MEDICAL COLLEGE AND 430 BEDDED HOSPITAL AND ALLIE",
+      "department": "MECON Limited||MECON Ltd.-Engineering Office, Delhi||Contracts",
+      "value": 4024520550.0,
+      "bids": 1,
+      "delay_days": 191.0
+    },
+    {
+      "tenderId": "20000020-HB-11777",
+      "internalId": "20000020-HB-11777",
+      "title": "SOR For MFM installation",
+      "department": "HINDUSTAN PETROLEUM CORPORATION LTD",
+      "value": 4000609503.62,
+      "bids": 1,
+      "delay_days": 18.0
+    },
+    {
+      "tenderId": "20000020-HB-11777",
+      "internalId": "20000020-HB-11777",
+      "title": "SOR For MFM installation",
+      "department": "HINDUSTAN PETROLEUM CORPORATION LTD",
+      "value": 4000609503.62,
+      "bids": 1,
+      "delay_days": 18.0
+    },
+    {
+      "tenderId": "PSER-SCT-KLN-C1801-17",
+      "internalId": "PSER-SCT-KLN-C1801-17",
+      "title": "ENGINEERING, PROCUREMENT, SUPPLY AND CONSTRUCTION OF JETTY, RETAINING WALL INCLUDING CONSTRUCTION OF ONSHORE-OFFSHORE CI",
+      "department": "Bharat Heavy Electricals Limited||BHEL-Power Sector Eastern Regions, Kolkata",
+      "value": 3979808401.2,
+      "bids": 1,
+      "delay_days": 193.0
+    },
+    {
+      "tenderId": "THDC/RKSH/CC-330",
+      "internalId": "THDC/RKSH/CC-330",
+      "title": "EPC of WIND POWER PROJECT",
+      "department": "THDC India Limited||THDC-Corporate Office, Rishikesh||Corporate Contracts",
+      "value": 3818158939.0,
+      "bids": 1,
+      "delay_days": 395.0
+    },
+    {
+      "tenderId": "NMC-CHAR (RT-2)",
+      "internalId": "NMC-CHAR (RT-2)",
+      "title": "Construction of proposed new Medical College at Sivasagar (Charaideu) District, Assam",
+      "department": "Unresolved",
+      "value": 3804900000.0,
+      "bids": 1,
+      "delay_days": 90.0
+    },
+    {
+      "tenderId": "0003D",
+      "internalId": "0003D",
+      "title": "Setting up of 4 blocks of  Grid Interactive Solar PV Power  Project  of each  65 MW AC capacity  2 blocks in Neyveli Tam",
+      "department": "Neyveli Lignite Corporation Limited||Corporate Office, Neyveli||Contracts and Purchase",
+      "value": 3735080570.0,
+      "bids": 1,
+      "delay_days": 137.0
+    },
+    {
+      "tenderId": "NTPC/Consultancy/9900257574",
+      "internalId": "NTPC/Consultancy/9900257574",
+      "title": "LOSS REDUCTION WORK UNDER RDSS IN ED 4th SRINAGAR, KASHMIR",
+      "department": "NTPC Limited||Corporate Centre||Consultancy Wing",
+      "value": 3721222842.99,
+      "bids": 1,
+      "delay_days": 185.0
+    },
+    {
+      "tenderId": "MMPL/MMLP/Nagpur/Conc./2025",
+      "internalId": "MMPL/MMLP/Nagpur/Conc./2025",
+      "title": "Development, Operation and Maintenance of the Multi Modal Logistics Park (MMLP) Nagpur at Sindi, in Wardha District in t",
+      "department": "National Highways Authority of India||National Highways Logistics Management Limited (HQ Delhi)",
+      "value": 3634400000.0,
+      "bids": 1,
+      "delay_days": 209.0
+    },
+    {
+      "tenderId": "641",
+      "internalId": "641",
+      "title": "Construction of International level Sports Complex (Phase-II) at Nathu Barkheda, Bhopal in the State of Madhya Pradesh",
+      "department": "Unresolved",
+      "value": 3615917305.0,
+      "bids": 1,
+      "delay_days": 189.0
+    },
+    {
+      "tenderId": "641",
+      "internalId": "641",
+      "title": "Construction of International level Sports Complex (Phase-II) at Nathu Barkheda, Bhopal in the State of Madhya Pradesh",
+      "department": "Unresolved",
+      "value": 3615917305.0,
+      "bids": 1,
+      "delay_days": 189.0
+    },
+    {
+      "tenderId": "641",
+      "internalId": "641",
+      "title": "Construction of International level Sports Complex (Phase-II) at Nathu Barkheda, Bhopal in the State of Madhya Pradesh",
+      "department": "Unresolved",
+      "value": 3615917305.0,
+      "bids": 1,
+      "delay_days": 189.0
+    },
+    {
+      "tenderId": "CCL/GM(CMC)/Hazaribag/2020/18",
+      "internalId": "CCL/GM(CMC)/Hazaribag/2020/18",
+      "title": "Hiring of HEMM and other allied equipment for removal of OB and extraction of Coal at Tapin North OCP of Hazaribag Area ",
+      "department": "Central Coalfields Limited||HQ CMC",
+      "value": 3607382000.0,
+      "bids": 1,
+      "delay_days": 60.0
+    },
+    {
+      "tenderId": "CCL/GM(CMC)/Hazaribag/2020/18",
+      "internalId": "CCL/GM(CMC)/Hazaribag/2020/18",
+      "title": "Hiring of HEMM and other allied equipment for removal of OB and extraction of Coal at Tapin North OCP of Hazaribag Area ",
+      "department": "Central Coalfields Limited||HQ CMC",
+      "value": 3607382000.0,
+      "bids": 1,
+      "delay_days": 60.0
+    },
+    {
+      "tenderId": "RECTPCL/P-20/Vemagiri/RFQ/2015-16/",
+      "internalId": "RECTPCL/P-20/Vemagiri/RFQ/2015-16/",
+      "title": "To establish Strengthening of Transmission System beyond Vemagiri",
+      "department": "Rural Electrification Corporation Limited",
+      "value": 3592550000.0,
+      "bids": 1,
+      "delay_days": 238.0
+    },
+    {
+      "tenderId": "TCIL/ITT-1/FSL Consortium/EoI/01",
+      "internalId": "TCIL/ITT-1/FSL Consortium/EoI/01",
+      "title": "Selection of Consortium partner for Computerization of Forensic Science Laboratories",
+      "department": "Telecommunications Consultants India Limited||Corporate Office - TCIL Bhawan||E-Gov Division - TCIL",
+      "value": 3573482036.0,
+      "bids": 1,
+      "delay_days": 970.0
+    }
+  ]
+}

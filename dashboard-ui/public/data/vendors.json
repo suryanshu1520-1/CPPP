@@ -1,0 +1,358 @@
+{
+  "success": true,
+  "source": "cleaned",
+  "generated_at": "2026-07-25T22:07:33+05:30",
+  "note": "vendor identities resolved via T2.2; confidence is the cluster's weakest link",
+  "data": [
+    {
+      "vendor": "SIMPLEX INFRASTRUCTURES LTD CHENNAI",
+      "name": "SIMPLEX INFRASTRUCTURES LTD CHENNAI",
+      "value": 1334833609230.89,
+      "contracts": 8,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "UDC CONSTRUCTION LTD",
+      "name": "UDC CONSTRUCTION LTD",
+      "value": 1014295619500.0,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "BHARAT HEAVY ELECTRICALS LIMITED",
+      "name": "BHARAT HEAVY ELECTRICALS LIMITED",
+      "value": 461357030402.05,
+      "contracts": 23,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "MEGHA ENGINEERING AND INFRASTRUCTURES LIMITED",
+      "name": "MEGHA ENGINEERING AND INFRASTRUCTURES LIMITED",
+      "value": 250892639358.7,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "SEKH HANIF",
+      "name": "SEKH HANIF",
+      "value": 239854985539.98,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "LARSEN AND TOUBRO HE",
+      "name": "LARSEN AND TOUBRO HE",
+      "value": 193184768199.59,
+      "contracts": 18,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "SMERA RATINGS LTD",
+      "name": "SMERA RATINGS LTD",
+      "value": 150000000000.0,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "RVR PROJECTS PRIVATE LIMITED",
+      "name": "RVR PROJECTS PRIVATE LIMITED",
+      "value": 130616280370.64,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "NCC LIMITED ENGINEERING PROJECTS INDIA LTD",
+      "name": "NCC LIMITED ENGINEERING PROJECTS INDIA LTD",
+      "value": 124938533665.22,
+      "contracts": 3,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "EVEY TRANS PRIVATE LIMITED",
+      "name": "EVEY TRANS PRIVATE LIMITED",
+      "value": 101938491899.1,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "ADANI INFRA INDIA PRIVATE LIMITED",
+      "name": "ADANI INFRA INDIA PRIVATE LIMITED",
+      "value": 101655032870.48,
+      "contracts": 8,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "BEML LIMITED",
+      "name": "BEML LIMITED",
+      "value": 96200447494.57,
+      "contracts": 11,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "RAIL VIKAS NIGAM LIMITED",
+      "name": "RAIL VIKAS NIGAM LIMITED",
+      "value": 95428463040.04,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "GUPTA GUPTA AND ASSOCIATES",
+      "name": "GUPTA GUPTA AND ASSOCIATES",
+      "value": 94191870978.6,
+      "contracts": 250,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "J N PATEL S J PATEL INDUSTRIES",
+      "name": "J N PATEL S J PATEL INDUSTRIES",
+      "value": 92793586509.76,
+      "contracts": 167,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "PT BARA DAYA ENERGI",
+      "name": "PT BARA DAYA ENERGI",
+      "value": 88293491580.0,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "KALPATARU POWER TRANSMISSION LIMITED",
+      "name": "KALPATARU POWER TRANSMISSION LIMITED",
+      "value": 87396293274.85,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "SECURITY AND INTELLIGENCE SERV",
+      "name": "SECURITY AND INTELLIGENCE SERV",
+      "value": 81353763032.83,
+      "contracts": 7,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "SAINIK MINING AND ALLIED SERVICES LIMITED",
+      "name": "SAINIK MINING AND ALLIED SERVICES LIMITED",
+      "value": 79259915911.71,
+      "contracts": 3,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "GMMCO LIMITED",
+      "name": "GMMCO LIMITED",
+      "value": 69519712737.82,
+      "contracts": 8,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "BHARATT HEAVY ELECTRICALS LIMITED",
+      "name": "BHARATT HEAVY ELECTRICALS LIMITED",
+      "value": 69000000000.0,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "AFCONS INFRASTRUCTURE LIMITED",
+      "name": "AFCONS INFRASTRUCTURE LIMITED",
+      "value": 65551355597.3,
+      "contracts": 8,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "HILLTOP HIRISE PVT LTD",
+      "name": "HILLTOP HIRISE PVT LTD",
+      "value": 65048983808.01,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "LCC PROJECTS PRIVATE LIMITED",
+      "name": "LCC PROJECTS PRIVATE LIMITED",
+      "value": 63101540692.68,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "AHLUWALIA CONTRACTS INDIA LIMITED",
+      "name": "AHLUWALIA CONTRACTS INDIA LIMITED",
+      "value": 62285727642.45,
+      "contracts": 5,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "UNION BANK OFINDIA",
+      "name": "UNION BANK OFINDIA",
+      "value": 60000000000.0,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "JMS MINING SERVICES PVT LTD",
+      "name": "JMS MINING SERVICES PVT LTD",
+      "value": 57175309751.2,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "JAI AMBEY EMERGENCY SERVICES I PRIVATE LIMITED",
+      "name": "JAI AMBEY EMERGENCY SERVICES I PRIVATE LIMITED",
+      "value": 57071699901.36,
+      "contracts": 30,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "M VIJAYAKUMAR GNFC LTD",
+      "name": "M VIJAYAKUMAR GNFC LTD",
+      "value": 55834659902.0,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "BADRI RAI AND AMPAMPAMP COMPANY",
+      "name": "BADRI RAI AND AMPAMPAMP COMPANY",
+      "value": 54940580294.04,
+      "contracts": 11,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "POWER MECH INDUSTRI PVT LTD",
+      "name": "POWER MECH INDUSTRI PVT LTD",
+      "value": 52299555498.59,
+      "contracts": 9,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "MAHALAXMI INFRACONTRACT PRIVATE LIMITED",
+      "name": "MAHALAXMI INFRACONTRACT PRIVATE LIMITED",
+      "value": 52290545177.96,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "LAXMI CONSTRUCTION AND CIVIL WORK",
+      "name": "LAXMI CONSTRUCTION AND CIVIL WORK",
+      "value": 49981825470.14,
+      "contracts": 7,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "TATA TECHNOLOGIES LIMITED",
+      "name": "TATA TECHNOLOGIES LIMITED",
+      "value": 48084664657.13,
+      "contracts": 10,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "NAVAYUGA ENGINEERING COMPANY LIMITED",
+      "name": "NAVAYUGA ENGINEERING COMPANY LIMITED",
+      "value": 47573803704.0,
+      "contracts": 1,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "BISWAJIT GHOSH MINING AND MOVERS",
+      "name": "BISWAJIT GHOSH MINING AND MOVERS",
+      "value": 46132494313.53,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "DINESHCHANDRA R AGRAWAL INFRACON PVT LTD",
+      "name": "DINESHCHANDRA R AGRAWAL INFRACON PVT LTD",
+      "value": 45570675549.4,
+      "contracts": 4,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "WPIL LIMITED",
+      "name": "WPIL LIMITED",
+      "value": 44345435912.54,
+      "contracts": 6,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "VENSAR CONSTRUCTIONS COMPANY LIMITED",
+      "name": "VENSAR CONSTRUCTIONS COMPANY LIMITED",
+      "value": 44166539997.19,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "HINDUSTAN CONSTRUCTION COMPANY LIMITED",
+      "name": "HINDUSTAN CONSTRUCTION COMPANY LIMITED",
+      "value": 43818075495.34,
+      "contracts": 93,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "LUBRIZOL INDIA PRIVATE LIMITED",
+      "name": "LUBRIZOL INDIA PRIVATE LIMITED",
+      "value": 40344438141.39,
+      "contracts": 9,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "TECHNO ELECTRIC AND ENGINEERING COMPANY LIMITED",
+      "name": "TECHNO ELECTRIC AND ENGINEERING COMPANY LIMITED",
+      "value": 40154409313.16,
+      "contracts": 10,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "TECNIMONT PRIVATE LIMITED",
+      "name": "TECNIMONT PRIVATE LIMITED",
+      "value": 38604341094.0,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "1 M S BRIDGE AND ROOF CO INDIA LTD 2 M S SRR PROJECTS PVT LTD",
+      "name": "1 M S BRIDGE AND ROOF CO INDIA LTD 2 M S SRR PROJECTS PVT LTD",
+      "value": 38109999742.87,
+      "contracts": 18,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "STEEL AUTHORITY OF INDIA LIMITED GOVT OF INDIA",
+      "name": "STEEL AUTHORITY OF INDIA LIMITED GOVT OF INDIA",
+      "value": 38096709415.94,
+      "contracts": 21,
+      "confidence": 0.667
+    },
+    {
+      "vendor": "KEC INTERNATIONAL LIMITED",
+      "name": "KEC INTERNATIONAL LIMITED",
+      "value": 37853751428.21,
+      "contracts": 5,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "ECO PROTECTION ENGINEERS PVT LTD",
+      "name": "ECO PROTECTION ENGINEERS PVT LTD",
+      "value": 36962348230.48,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "JP STRUCTURES PRIVATE LIMITED",
+      "name": "JP STRUCTURES PRIVATE LIMITED",
+      "value": 36358111723.39,
+      "contracts": 3,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "MACKINTOSH BURN LIMITED",
+      "name": "MACKINTOSH BURN LIMITED",
+      "value": 35309080660.97,
+      "contracts": 2,
+      "confidence": 1.0
+    },
+    {
+      "vendor": "SICAL LOGISTICS LIMITED",
+      "name": "SICAL LOGISTICS LIMITED",
+      "value": 35156839278.0,
+      "contracts": 3,
+      "confidence": 1.0
+    }
+  ]
+}
