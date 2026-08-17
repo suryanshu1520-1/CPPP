@@ -22,3 +22,8 @@ The app reads from two sources: **Supabase (Postgres)** for the live-query route
 ## Getting started
 
 Application setup lives in `dashboard-ui/README.md`. There is no buildable app at the repository root — the root `package.json` intentionally only declares `next` as a dependency so Vercel's framework auto-detection finds it before routing the actual install/build into `dashboard-ui/`.
+
+
+## Author & Research
+
+Built and maintained by **[Suryanshu Chaturvedi](https://suryanshu.space)** — Policy Researcher & Civic-Tech Product Engineer.
