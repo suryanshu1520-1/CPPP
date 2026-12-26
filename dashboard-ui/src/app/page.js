@@ -106,6 +106,8 @@ export default function DashboardShell() {
   const [scorecardHhi, setScorecardHhi] = useState(null);
   const [scorecardIri, setScorecardIri] = useState(null);
   const [scorecardBids, setScorecardBids] = useState([]);
+  const [scorecardScatterplot, setScorecardScatterplot] = useState([]);
+  const lastSankeyOrgRef = useRef(null);
 
   // Search parameters (Civic Query Canvas)
   const [searchQ, setSearchQ] = useState('');
@@ -282,26 +284,25 @@ export default function DashboardShell() {
     setScorecardLoading(true);
     setActiveScorecard(deptName);
     try {
-      const [hhiRes, iriRes, bidsRes, scatterRes] = await Promise.all([
-        fetch(`/api/metrics/hhi?org=${encodeURIComponent(deptName)}`),
-        fetch(`/api/metrics/iri?org=${encodeURIComponent(deptName)}`),
-        fetch(`/api/metrics/bids-distribution?org=${encodeURIComponent(deptName)}`),
-        fetch(`/api/metrics/scatterplot?org=${encodeURIComponent(deptName)}`)
+      const [scorecardRes, iriRes] = await Promise.all([
+        fetch(`/api/metrics/org-scorecard?org=${encodeURIComponent(deptName)}`),
+        fetch(`/api/metrics/iri?org=${encodeURIComponent(deptName)}`)
       ]);
 
-      const hhi = await hhiRes.json();
+      const scorecard = await scorecardRes.json();
       const iri = await iriRes.json();
-      const bids = await bidsRes.json();
-      const scatter = await scatterRes.json();
 
-      setScorecardHhi(hhi.success ? hhi : null);
+      const hhi = scorecard.hhi;
+      const bids = scorecard.bidsDistribution;
+      const scatter = scorecard.scatterplot;
+
+      setScorecardHhi(scorecard.success && hhi?.success ? hhi : null);
       setScorecardIri(iri.success ? iri : null);
-      setScorecardBids(bids.success ? bids.data : []);
-      if (scatter.success && scatter.data.length > 0) {
-        setScatterplotData(scatter.data);
-      }
+      setScorecardBids(scorecard.success && bids?.success ? (bids.data || []) : []);
+      setScorecardScatterplot(scorecard.success && scatter?.success ? (scatter.data || []) : []);
     } catch (e) {
       console.error("Failed to fetch scorecard details:", e);
+      setScorecardScatterplot([]);
     } finally {
       setScorecardLoading(false);
     }
@@ -333,6 +334,9 @@ export default function DashboardShell() {
       setSankeyData(result.data || { nodes: [], links: [] });
     } catch (e) {
       console.error("Failed to fetch Sankey data:", e);
+      if (lastSankeyOrgRef.current === org) {
+        lastSankeyOrgRef.current = null;
+      }
     } finally {
       setSankeyLoading(false);
     }
@@ -354,11 +358,19 @@ export default function DashboardShell() {
     fetchMacroData();
   }, []);
 
-  // Re-fetch heatmap and sankey when drilldown changes
+  // Re-fetch heatmap when drilldown changes (visible on default macro tab)
   useEffect(() => {
     fetchHeatmapData(activeScorecard || '');
-    fetchSankeyData(activeScorecard || '');
   }, [activeScorecard]);
+
+  // Lazily fetch Sankey data only when vendor tab is active and org scope changed
+  useEffect(() => {
+    if (activeTab !== 'vendor') return;
+    const sankeyOrg = activeScorecard || '';
+    if (lastSankeyOrgRef.current === sankeyOrg) return;
+    lastSankeyOrgRef.current = sankeyOrg;
+    fetchSankeyData(sankeyOrg);
+  }, [activeTab, activeScorecard]);
 
   // Handle Civic Auditor Search Submit
   const handleSearchSubmit = (e) => {
@@ -891,6 +903,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                         onClick={() => {
                           setStakeholderView(lens.id);
                           setActiveScorecard(null);
+                          setScorecardScatterplot([]);
                         }}
                         style={{
                           display: 'flex',
@@ -925,7 +938,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                           <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Dynamically calculated contract concentration and integrity risks.</p>
                         </div>
                       </div>
-                      <button className={styles.btnCloseScorecard} onClick={() => { setActiveScorecard(null); fetchMacroData(); }}>
+                      <button className={styles.btnCloseScorecard} onClick={() => { setActiveScorecard(null); setScorecardScatterplot([]); }}>
                         Clear Drilldown <X size={16} />
                       </button>
                     </div>
@@ -1341,7 +1354,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                       </span>
                     </div>
                     <BidWindowScatterplot
-                      data={toScatterplotPoints(scatterplotData)}
+                      data={toScatterplotPoints(activeScorecard && scorecardScatterplot.length > 0 ? scorecardScatterplot : scatterplotData)}
                       onPointClick={handleScatterNodeClick}
                     />
                     <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '6px', lineHeight: '1.5' }}>

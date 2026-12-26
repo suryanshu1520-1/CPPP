@@ -28,15 +28,20 @@ const R2_SECRET_KEY = firstEnv(
   'R2_Secret_Access_Key',
 );
 
-function getR2Client() {
-  return new S3Client({
-    endpoint: R2_ENDPOINT,
-    credentials: {
-      accessKeyId: R2_ACCESS_KEY,
-      secretAccessKey: R2_SECRET_KEY,
-    },
-    region: 'auto',
-  });
+let r2ClientInstance: S3Client | null = null;
+
+export function getR2Client(): S3Client {
+  if (!r2ClientInstance) {
+    r2ClientInstance = new S3Client({
+      endpoint: R2_ENDPOINT,
+      credentials: {
+        accessKeyId: R2_ACCESS_KEY,
+        secretAccessKey: R2_SECRET_KEY,
+      },
+      region: 'auto',
+    });
+  }
+  return r2ClientInstance;
 }
 
 /**
