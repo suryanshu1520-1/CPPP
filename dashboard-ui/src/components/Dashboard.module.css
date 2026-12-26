@@ -4,6 +4,32 @@
   width: 100%;
 }
 
+.skipLink {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 20000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--accent-blue);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transform: translateY(-200%);
+  opacity: 0;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.skipLink:focus,
+.skipLink:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
 .sidebar {
   width: 280px;
   background: var(--bg-card);
@@ -36,6 +62,12 @@
 }
 
 .navItem {
+  width: 100%;
+  background: transparent;
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: inherit;
+  text-align: left;
   padding: 12px 16px;
   border-radius: 8px;
   color: var(--text-secondary);
@@ -53,6 +85,13 @@
   color: var(--text-primary);
 }
 
+.navItem:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
 .navItem.active {
   background: var(--accent-blue-glow);
   color: var(--accent-blue);
@@ -64,6 +103,11 @@
   padding: 32px 48px;
   overflow-y: auto;
   height: 100vh;
+}
+
+.mainContent:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: -2px;
 }
 
 .header {
@@ -207,6 +251,113 @@
 .table tr:hover td {
   background: rgba(0, 0, 0, 0.02);
   cursor: pointer;
+}
+
+.tenderRowBtn {
+  background: transparent;
+  border: none;
+  padding: 2px 4px;
+  margin: -2px -4px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  color: var(--accent-blue);
+  text-align: left;
+  cursor: pointer;
+}
+
+.tenderRowBtn:hover {
+  text-decoration: underline;
+}
+
+.tenderRowBtn:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+.badge.filterChipBtn {
+  font-family: inherit;
+  text-transform: none;
+  cursor: pointer;
+  gap: 4px;
+  transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.filterChipBtn:hover {
+  filter: brightness(0.95);
+}
+
+.filterChipBtn:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}
+
+.filterChipIcon {
+  flex-shrink: 0;
+}
+
+.deptItem {
+  width: 100%;
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deptItem:hover {
+  border-color: var(--accent-blue);
+}
+
+.deptItem:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+  border-color: var(--accent-blue);
+}
+
+.deptItemInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.deptItemName {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--accent-blue);
+}
+
+.deptItemMeta {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.deptItemStats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.deptItemValue {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.deptItemIri {
+  font-size: 0.75rem;
+  color: var(--color-risk-high);
 }
 
 /* Badges */
@@ -883,19 +1034,39 @@
   margin-left: 6px;
 }
 
-.tooltipTrigger {
+.tooltipTrigger,
+.tooltipTriggerBtn {
   color: var(--text-secondary);
   cursor: pointer;
   transition: color 0.2s;
 }
 
-.tooltipTrigger:hover {
+.tooltipTriggerBtn {
+  background: transparent;
+  border: none;
+  padding: 2px;
+  margin: -2px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.tooltipTrigger:hover,
+.tooltipTriggerBtn:hover {
+  color: var(--text-primary);
+}
+
+.tooltipTriggerBtn:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
   color: var(--text-primary);
 }
 
 .tooltipPopoverActive {
   position: absolute;
-  bottom: 130%;
+  bottom: calc(100% + 8px);
   left: 50%;
   transform: translateX(-50%);
   width: 250px;
@@ -908,8 +1079,18 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  pointer-events: none;
+  pointer-events: auto;
+  text-align: left;
   animation: fadeInTooltip 0.15s ease forwards;
+}
+
+.tooltipPopoverActive::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 12px;
 }
 
 @keyframes fadeInTooltip {
