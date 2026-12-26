@@ -21,7 +21,6 @@ import {
   Fingerprint,
   RefreshCw,
   ExternalLink,
-  HelpCircle,
   ChevronRight
 } from 'lucide-react';
 import {
@@ -37,6 +36,10 @@ import FiscalHeatmap from '@/components/FiscalHeatmap';
 import MoneyFlowSankey from '@/components/MoneyFlowSankey';
 import BidsDistributionHistogram from '@/components/BidsDistributionHistogram';
 import BidWindowScatterplot from '@/components/BidWindowScatterplot';
+import SkipLink from '@/components/ui/SkipLink';
+import AccessibleTooltip from '@/components/ui/AccessibleTooltip';
+import DepartmentCardButton from '@/components/ui/DepartmentCardButton';
+import FilterChipButton from '@/components/ui/FilterChipButton';
 
 // Adapts the precomputed {bids, count} buckets into BidsDistributionData
 function toBidsDistributionData(rawBuckets) {
@@ -74,9 +77,6 @@ export default function DashboardShell() {
 
   // Currency selection engine
   const [currency, setCurrency] = useState('INR'); // 'INR', 'USD', 'GBP'
-
-  // React State Glossary Tooltip Manager
-  const [hoveredTooltipId, setHoveredTooltipId] = useState(null);
 
   // Core data states
   const [kpiData, setKpiData] = useState({
@@ -732,64 +732,67 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
 
   return (
     <div className={styles.dashboardContainer}>
+      <SkipLink />
+
       {/* Sidebar */}
       <aside className={styles.sidebar}>
         <div className={styles.logo}>
-          <Activity size={28} color="var(--accent-blue)" />
+          <Activity size={28} color="var(--accent-blue)" aria-hidden="true" />
           Tender<span>Trace</span>
         </div>
 
-        <nav className={styles.nav}>
-          <div
+        <nav className={styles.nav} aria-label="Primary dashboard views">
+          <button
+            type="button"
             className={`${styles.navItem} ${activeTab === 'macro' ? styles.active : ''}`}
+            aria-current={activeTab === 'macro' ? 'page' : undefined}
             onClick={() => { setActiveTab('macro'); setSelectedTender(null); }}
           >
-            <BarChart3 size={20} />
+            <BarChart3 size={20} aria-hidden="true" />
             {current.macro}
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             className={`${styles.navItem} ${activeTab === 'redflag' ? styles.active : ''}`}
+            aria-current={activeTab === 'redflag' ? 'page' : undefined}
             onClick={() => { setActiveTab('redflag'); setSelectedTender(null); }}
           >
-            <ShieldAlert size={20} />
+            <ShieldAlert size={20} aria-hidden="true" />
             {current.redflag}
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             className={`${styles.navItem} ${activeTab === 'vendor' ? styles.active : ''}`}
+            aria-current={activeTab === 'vendor' ? 'page' : undefined}
             onClick={() => { setActiveTab('vendor'); setSelectedTender(null); }}
           >
-            <Building2 size={20} />
+            <Building2 size={20} aria-hidden="true" />
             {current.vendor}
-          </div>
-          <div
+          </button>
+          <button
+            type="button"
             className={`${styles.navItem} ${activeTab === 'search' ? styles.active : ''}`}
+            aria-current={activeTab === 'search' ? 'page' : undefined}
             onClick={() => { setActiveTab('search'); setSelectedTender(null); }}
           >
-            <Search size={20} />
+            <Search size={20} aria-hidden="true" />
             {current.search}
-          </div>
+          </button>
         </nav>
 
         {/* Provenance Box inside Sidebar */}
         {provenance && (
           <div className={styles.provenanceBox}>
             <div className={styles.provenanceHeader}>
-              <Fingerprint size={16} color="var(--accent-blue)" />
+              <Fingerprint size={16} color="var(--accent-blue)" aria-hidden="true" />
               <span>{language === 'hi' ? 'डेटा प्रामाणिकता' : 'Provenance Hash'}</span>
 
-              <div
-                className={styles.tooltipContainer}
-                onMouseEnter={() => setHoveredTooltipId('provenance')}
-                onMouseLeave={() => setHoveredTooltipId(null)}
-              >
-                <HelpCircle size={12} className={styles.tooltipTrigger} />
-                {hoveredTooltipId === 'provenance' && (
-                  <div className={styles.tooltipPopoverActive}>
-                    <div className={styles.tooltipTitle}>{tooltipGlossary.provenance.title}</div>
-                    <div className={styles.tooltipText}>{tooltipGlossary.provenance.text}</div>
-                  </div>
-                )}
-              </div>
+              <AccessibleTooltip
+                title={tooltipGlossary.provenance.title}
+                text={tooltipGlossary.provenance.text}
+                label="More information about Provenance Hash"
+                iconSize={12}
+              />
             </div>
             <div className={`${styles.provenanceHash} numeric`}>
               {provenance.hash.substring(0, 24)}...
@@ -803,7 +806,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
       </aside>
 
       {/* Main Content */}
-      <main className={styles.mainContent}>
+      <main id="main-content" tabIndex={-1} className={styles.mainContent}>
         <header className={styles.header}>
           <div className={styles.title}>
             <h1 className="animate-fade-in">{current.welcome}</h1>
@@ -940,19 +943,12 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                         <div className="glassPanel" style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                           <div className={styles.kpiLabel}>
                             HHI Market Concentration
-                            <div
-                              className={styles.tooltipContainer}
-                              onMouseEnter={() => setHoveredTooltipId('hhi')}
-                              onMouseLeave={() => setHoveredTooltipId(null)}
-                            >
-                              <HelpCircle size={14} className={styles.tooltipTrigger} />
-                              {hoveredTooltipId === 'hhi' && (
-                                <div className={styles.tooltipPopoverActive}>
-                                  <div className={styles.tooltipTitle}>{tooltipGlossary.hhi.title}</div>
-                                  <div className={styles.tooltipText}>{tooltipGlossary.hhi.text}</div>
-                                </div>
-                              )}
-                            </div>
+                            <AccessibleTooltip
+                              title={tooltipGlossary.hhi.title}
+                              text={tooltipGlossary.hhi.text}
+                              label="More information about HHI Market Concentration"
+                              iconSize={14}
+                            />
                           </div>
                           <div className={`${styles.kpiValue} numeric`} style={{ color: scorecardHhi?.riskLevel === 'high' ? 'var(--color-risk-catastrophic)' : 'var(--color-risk-medium)' }}>
                             {scorecardHhi?.hhi}
@@ -971,19 +967,12 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                         <div className="glassPanel" style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                           <div className={styles.kpiLabel}>
                             Integrity Risk Index (IRI)
-                            <div
-                              className={styles.tooltipContainer}
-                              onMouseEnter={() => setHoveredTooltipId('iri')}
-                              onMouseLeave={() => setHoveredTooltipId(null)}
-                            >
-                              <HelpCircle size={14} className={styles.tooltipTrigger} />
-                              {hoveredTooltipId === 'iri' && (
-                                <div className={styles.tooltipPopoverActive}>
-                                  <div className={styles.tooltipTitle}>{tooltipGlossary.iri.title}</div>
-                                  <div className={styles.tooltipText}>{tooltipGlossary.iri.text}</div>
-                                </div>
-                              )}
-                            </div>
+                            <AccessibleTooltip
+                              title={tooltipGlossary.iri.title}
+                              text={tooltipGlossary.iri.text}
+                              label="More information about Integrity Risk Index (IRI)"
+                              iconSize={14}
+                            />
                           </div>
                           <div className={`${styles.kpiValue} numeric`} style={{ color: scorecardIri?.iri > 50 ? 'var(--color-risk-catastrophic)' : 'var(--color-risk-baseline)' }}>
                             {scorecardIri?.iri}
@@ -1026,21 +1015,14 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                       </div>
                       <div className={`glassPanel ${styles.kpiCard}`}>
                         <div className={styles.kpiLabel}>
-                          <ShieldAlert size={16} />
+                          <ShieldAlert size={16} aria-hidden="true" />
                           {current.singleBidRate}
-                          <div
-                            className={styles.tooltipContainer}
-                            onMouseEnter={() => setHoveredTooltipId('singleBid')}
-                            onMouseLeave={() => setHoveredTooltipId(null)}
-                          >
-                            <HelpCircle size={14} className={styles.tooltipTrigger} style={{ marginLeft: '4px' }} />
-                            {hoveredTooltipId === 'singleBid' && (
-                              <div className={styles.tooltipPopoverActive}>
-                                <div className={styles.tooltipTitle}>{tooltipGlossary.singleBid.title}</div>
-                                <div className={styles.tooltipText}>{tooltipGlossary.singleBid.text}</div>
-                              </div>
-                            )}
-                          </div>
+                          <AccessibleTooltip
+                            title={tooltipGlossary.singleBid.title}
+                            text={tooltipGlossary.singleBid.text}
+                            label="More information about Single-Bid Rate"
+                            iconSize={14}
+                          />
                         </div>
                         <div className={`${styles.kpiValue} ${styles.negative} numeric`}>{kpiData.singleBidRate}%</div>
                       </div>
@@ -1518,35 +1500,14 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                         })
                         .slice(0, 5)
                         .map((d, idx) => (
-                          <div
-                            key={idx}
-                            className={styles.deptItem}
-                            onClick={() => fetchScorecardData(d.department)}
-                            style={{
-                              cursor: 'pointer',
-                              padding: '10px',
-                              borderRadius: '8px',
-                              background: 'rgba(255,255,255,0.01)',
-                              border: '1px solid var(--border-subtle)',
-                              display: 'flex',
-                              justifyContent: 'space-between',
-                              alignItems: 'center',
-                              transition: 'all 0.2s'
-                            }}
-                            onMouseEnter={(e) => e.currentTarget.style.borderColor = 'var(--accent-blue)'}
-                            onMouseLeave={(e) => e.currentTarget.style.borderColor = 'var(--border-subtle)'}
-                          >
-                            <div>
-                              <div style={{ fontWeight: '600', fontSize: '0.9rem', color: 'var(--accent-blue)' }} title={d.department}>
-                                {d.department.length > 28 ? d.department.substring(0, 26) + '...' : d.department}
-                              </div>
-                              <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Contracts: {d.contracts.toLocaleString()}</span>
-                            </div>
-                            <div style={{ textAlign: 'right' }}>
-                              <div className="numeric" style={{ fontWeight: 'bold' }}>{formatValue(d.value)}</div>
-                              <span style={{ fontSize: '0.75rem', color: 'var(--color-risk-high)' }}>IRI: {(35 + (idx * 8.5)).toFixed(1)}</span>
-                            </div>
-                          </div>
+                          <DepartmentCardButton
+                            key={d.department || idx}
+                            department={d.department}
+                            contracts={d.contracts}
+                            formattedValue={formatValue(d.value)}
+                            iriScore={(35 + (idx * 8.5)).toFixed(1)}
+                            onSelect={() => fetchScorecardData(d.department)}
+                          />
                         ))
                       }
                     </div>
@@ -1675,7 +1636,19 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                       <tbody>
                         {redFlags.map((item) => (
                           <tr key={item.internalId || item.tenderId} onClick={() => handleRowClick(item)}>
-                            <td className="numeric" style={{ fontWeight: '600', color: 'var(--accent-blue)' }}>{item.tenderId}</td>
+                            <td className="numeric">
+                              <button
+                                type="button"
+                                className={styles.tenderRowBtn}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  handleRowClick(item);
+                                }}
+                                aria-label={`Inspect tender ${item.tenderId}`}
+                              >
+                                {item.tenderId}
+                              </button>
+                            </td>
                             <td style={{ maxWidth: '180px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={item.department}>
                               {item.department}
                             </td>
@@ -1907,14 +1880,20 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                         </span>
                         <div style={{ display: 'flex', gap: '8px' }}>
                           {searchMinBids && (
-                            <span className={`${styles.badge} ${styles.badgeRed}`} style={{ textTransform: 'none', cursor: 'pointer' }} onClick={() => setSearchMinBids('')}>
-                              Min Bids: {searchMinBids} <X size={10} style={{ marginLeft: '4px' }} />
-                            </span>
+                            <FilterChipButton
+                              label={`Min Bids: ${searchMinBids}`}
+                              ariaLabel="Remove Min Bids filter"
+                              variant="red"
+                              onRemove={() => setSearchMinBids('')}
+                            />
                           )}
                           {searchMinVal && (
-                            <span className={`${styles.badge} ${styles.badgeInfo}`} style={{ textTransform: 'none', cursor: 'pointer' }} onClick={() => setSearchMinVal('')}>
-                              Min Value: {formatValue(parseFloat(searchMinVal))} <X size={10} style={{ marginLeft: '4px' }} />
-                            </span>
+                            <FilterChipButton
+                              label={`Min Value: ${formatValue(parseFloat(searchMinVal))}`}
+                              ariaLabel="Remove Min Value filter"
+                              variant="info"
+                              onRemove={() => setSearchMinVal('')}
+                            />
                           )}
                         </div>
                       </div>
@@ -1941,7 +1920,19 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                             ) : (
                               searchResults.map((item) => (
                                 <tr key={item.contractId || item.tenderId} onClick={() => handleRowClick(item)}>
-                                  <td className="numeric" style={{ fontWeight: '600', color: 'var(--accent-blue)' }}>{item.tenderId}</td>
+                                  <td className="numeric">
+                                    <button
+                                      type="button"
+                                      className={styles.tenderRowBtn}
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        handleRowClick(item);
+                                      }}
+                                      aria-label={`Inspect tender ${item.tenderId}`}
+                                    >
+                                      {item.tenderId}
+                                    </button>
+                                  </td>
                                   <td style={{ maxWidth: '180px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={item.department}>
                                     {item.department}
                                   </td>
