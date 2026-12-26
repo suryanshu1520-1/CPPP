@@ -1,29 +1,50 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useContext, useEffect, useSyncExternalStore } from "react";
 
 const LanguageContext = createContext();
 
+const LANGUAGE_EVENT = "app_lang_change";
+
+const subscribeLanguage = (callback) => {
+  window.addEventListener("storage", callback);
+  window.addEventListener(LANGUAGE_EVENT, callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener(LANGUAGE_EVENT, callback);
+  };
+};
+
+const getLanguageSnapshot = () => {
+  try {
+    return localStorage.getItem("app_lang") || "en";
+  } catch {
+    return "en";
+  }
+};
+
+const getServerLanguageSnapshot = () => "en";
+
 export const LanguageProvider = ({ children }) => {
-  const [language, setLanguage] = useState("en"); // "en" or "hi"
+  const language = useSyncExternalStore(
+    subscribeLanguage,
+    getLanguageSnapshot,
+    getServerLanguageSnapshot
+  );
 
-  // Persist language preference
+  // Sync the 'lang-hi' class on the document body for global font changes
   useEffect(() => {
-    const saved = localStorage.getItem("app_lang");
-    if (saved) setLanguage(saved);
-  }, []);
-
-  const toggleLanguage = () => {
-    const newLang = language === "en" ? "hi" : "en";
-    setLanguage(newLang);
-    localStorage.setItem("app_lang", newLang);
-    
-    // Toggle the 'lang-hi' class on the document body for global font changes
-    if (newLang === "hi") {
+    if (language === "hi") {
       document.body.classList.add("lang-hi");
     } else {
       document.body.classList.remove("lang-hi");
     }
+  }, [language]);
+
+  const toggleLanguage = () => {
+    const newLang = language === "en" ? "hi" : "en";
+    localStorage.setItem("app_lang", newLang);
+    window.dispatchEvent(new Event(LANGUAGE_EVENT));
   };
 
   return (
