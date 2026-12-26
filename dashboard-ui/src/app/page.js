@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
 import { useLanguage } from '@/context/LanguageContext';
 import styles from '@/components/Dashboard.module.css';
 import {
@@ -67,10 +67,33 @@ function toScatterplotPoints(rawPoints) {
   }));
 }
 
+const THEME_EVENT = 'app_theme_change';
+
+const subscribeNoop = () => () => {};
+
+const subscribeTheme = (callback) => {
+  window.addEventListener('storage', callback);
+  window.addEventListener(THEME_EVENT, callback);
+  return () => {
+    window.removeEventListener('storage', callback);
+    window.removeEventListener(THEME_EVENT, callback);
+  };
+};
+
+const getThemeSnapshot = () => {
+  try {
+    return localStorage.getItem('theme') === 'monokai';
+  } catch {
+    return false;
+  }
+};
+
+const getServerThemeSnapshot = () => false;
+
 export default function DashboardShell() {
   const { language, toggleLanguage } = useLanguage();
   const [activeTab, setActiveTab] = useState('macro');
-  const [isMounted, setIsMounted] = useState(false);
+  const isMounted = useSyncExternalStore(subscribeNoop, () => true, () => false);
 
   // Currency selection engine
   const [currency, setCurrency] = useState('INR'); // 'INR', 'USD', 'GBP'
@@ -142,37 +165,30 @@ export default function DashboardShell() {
   const [leaderboardFilter, setLeaderboardFilter] = useState('all'); // 'all', 'states', 'central'
 
   // Monokai dark mode
-  const [isDarkMode, setIsDarkMode] = useState(false);
-
-  // Initialise theme from localStorage on mount
-  useEffect(() => {
-    const saved = typeof window !== 'undefined' ? localStorage.getItem('theme') : null;
-    if (saved === 'monokai') {
-      setIsDarkMode(true);
-      document.documentElement.setAttribute('data-theme', 'monokai');
-    }
-  }, []);
+  const isDarkMode = useSyncExternalStore(
+    subscribeTheme,
+    getThemeSnapshot,
+    getServerThemeSnapshot
+  );
 
   // Apply / remove Monokai theme attribute whenever isDarkMode changes
   useEffect(() => {
     if (isDarkMode) {
       document.documentElement.setAttribute('data-theme', 'monokai');
-      localStorage.setItem('theme', 'monokai');
     } else {
       document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('theme', 'light');
     }
   }, [isDarkMode]);
 
-  const toggleTheme = () => setIsDarkMode(prev => !prev);
+  const toggleTheme = () => {
+    const nextTheme = isDarkMode ? 'light' : 'monokai';
+    localStorage.setItem('theme', nextTheme);
+    window.dispatchEvent(new Event(THEME_EVENT));
+  };
 
   // Loading states
   const [loading, setLoading] = useState(true);
   const [searchLoading, setSearchLoading] = useState(false);
-
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   // Fetch macro analytics (KPIs, Trends, Leaderboards, Provenance, Distribution, Scatterplot)
   const fetchMacroData = async () => {
@@ -340,24 +356,45 @@ export default function DashboardShell() {
 
   // Trigger tab changes
   useEffect(() => {
-    if (activeTab === 'redflag') {
-      fetchRedFlagData();
-    } else if (activeTab === 'vendor') {
-      fetchVendorData();
-    } else if (activeTab === 'search') {
-      fetchSearchData();
-    }
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      if (activeTab === 'redflag') {
+        fetchRedFlagData();
+      } else if (activeTab === 'vendor') {
+        fetchVendorData();
+      } else if (activeTab === 'search') {
+        fetchSearchData();
+      }
+    });
+    return () => {
+      active = false;
+    };
   }, [activeTab, redFlagFilter, searchPage]);
 
   // Initial macro data fetch on mount (avoids re-fetch on drilldown)
   useEffect(() => {
-    fetchMacroData();
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      fetchMacroData();
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   // Re-fetch heatmap and sankey when drilldown changes
   useEffect(() => {
-    fetchHeatmapData(activeScorecard || '');
-    fetchSankeyData(activeScorecard || '');
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      fetchHeatmapData(activeScorecard || '');
+      fetchSankeyData(activeScorecard || '');
+    });
+    return () => {
+      active = false;
+    };
   }, [activeScorecard]);
 
   // Handle Civic Auditor Search Submit
@@ -1322,7 +1359,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                       onBarClick={handleHistogramBarClick}
                     />
                     <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '12px', textAlign: 'center' }}>
-                      * Click on the "1 Bid" bar to isolate all single-bid contracts in the Civic Auditor tab.
+                      * Click on the &quot;1 Bid&quot; bar to isolate all single-bid contracts in the Civic Auditor tab.
                     </p>
                   </div>
 
@@ -2084,7 +2121,7 @@ IRI Composite Integrity Risk Factor: ${scorecardIri ? scorecardIri.iri : '74.5 (
                     <Info size={14} /> {current.eli5Title}
                   </div>
                   <p className={styles.insightText}>
-                    The government only gave companies {selectedTender.bidWindow} days to write and send their applications. That is way too quick, so new companies couldn't apply in time.
+                    The government only gave companies {selectedTender.bidWindow} days to write and send their applications. That is way too quick, so new companies couldn&apos;t apply in time.
                   </p>
                 </div>
               )}

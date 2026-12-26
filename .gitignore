@@ -23,6 +23,8 @@
 !*.json
 !*.mjs
 !*.toml
+!*.yml
+!*.yaml
 !*.sql
 !*.html
 
